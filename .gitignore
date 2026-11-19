@@ -131,7 +131,6 @@ acs-*.bib
 *.slo
 *.sls
 
-# uncomment this for glossaries-extra (will ignore makeindex's style files!)
 # *.ist
 
 # gnuplot
@@ -333,3 +332,12 @@ auto/*
 # option is specified. Footnotes are the stored in a file with suffix Notes.bib.
 # Uncomment the next line to have this generated file ignored.
 #*Notes.bib
+
+
+# C
+*.o
+*.out
+mochila_multidimensional
+build/
+
+*.sh
