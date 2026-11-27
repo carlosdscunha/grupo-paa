@@ -1,0 +1,2083 @@
+30
+1000
+1000
+Smartphone Padrao
+2764
+169
+116
+Notebook Padrao
+4227
+2008
+2412
+Carregador USB C Padrao
+145
+77
+91
+Cabo HDMI Padrao
+39
+104
+156
+Power Bank 10000mAh Padrao
+155
+217
+174
+Fone Bluetooth Padrao
+374
+52
+85
+Mouse Sem Fio Padrao
+153
+84
+148
+Teclado Compacto Padrao
+327
+475
+697
+HD Externo 1TB Padrao
+468
+168
+127
+Pendrive 64GB Padrao
+44
+17
+16
+Adaptador Tomada Padrao
+41
+67
+74
+Tablet Padrao
+2355
+491
+687
+Leitor Digital Kindle Padrao
+650
+189
+220
+Camera Compacta Padrao
+2378
+354
+403
+Tripe Portatil Padrao
+132
+399
+543
+Garrafa Termica 500ml Padrao
+90
+283
+562
+Marmita Plastica Padrao
+44
+219
+949
+Talheres Inox Padrao
+28
+87
+130
+Barra Cereal Padrao
+7
+32
+37
+Pacote Castanhas 100g Padrao
+21
+98
+160
+Chocolate 90g Padrao
+15
+103
+116
+Cafe Soluvel Sache Padrao
+17
+57
+90
+Garrafa Agua 1L Padrao
+9
+917
+1030
+Isotonico 500ml Padrao
+9
+502
+638
+Biscoito Integral Padrao
+10
+137
+305
+Camiseta Algodao Padrao
+66
+211
+667
+Calca Jeans Padrao
+153
+556
+1695
+Casaco Corta Vento Padrao
+210
+363
+1284
+Par Meias Padrao
+25
+62
+216
+Cueca Boxer Padrao
+32
+64
+143
+Toalha Microfibra Padrao
+49
+162
+476
+Bone Esportivo Padrao
+76
+86
+551
+Oculos Sol Padrao
+400
+47
+262
+Chinelo Borracha Padrao
+54
+283
+866
+Tenis Corrida Padrao
+472
+589
+2510
+Capa Chuva Padrao
+55
+174
+408
+Luvas Termicas Padrao
+88
+130
+371
+Gorro La Padrao
+43
+88
+272
+Caderno A5 Padrao
+43
+324
+449
+Agenda Anual Padrao
+53
+333
+455
+Caneta Esferografica Padrao
+6
+13
+17
+Lapiseira 07 Padrao
+19
+14
+15
+Borracha Branca Padrao
+3
+24
+23
+Marca Texto Padrao
+9
+18
+22
+Bloco Notas Adesivo Padrao
+14
+53
+54
+Livro Bolso Padrao
+57
+235
+461
+Calculadora Cientifica Padrao
+110
+120
+186
+Grampeador Mini Padrao
+24
+82
+128
+Pasta Documentos Padrao
+18
+114
+368
+Regua 20cm Padrao
+8
+24
+29
+Escova Dentes Padrao
+20
+24
+46
+Creme Dental 90g Padrao
+12
+96
+105
+Fio Dental Padrao
+14
+27
+33
+Desodorante Rollon Padrao
+18
+77
+119
+Sabonete Liquido 100ml Padrao
+23
+135
+150
+Shampoo Frasco 100ml Padrao
+19
+110
+142
+Protetor Solar FPS50 Padrao
+61
+129
+189
+Repelente Insetos Padrao
+35
+134
+181
+Alcool Gel 70 100ml Padrao
+14
+99
+114
+Lenco Umedecido Padrao
+15
+162
+288
+Pente Bolso Padrao
+10
+22
+36
+Cortador Unhas Padrao
+16
+35
+25
+Protetor Labial Padrao
+26
+14
+19
+Kit Primeiros Socorros Padrao
+88
+244
+601
+Analgesico Caixa Padrao
+17
+35
+56
+Curativo Adesivo Padrao
+14
+26
+45
+Soro Fisiologico 100ml Padrao
+11
+126
+143
+Antisseptico Spray Padrao
+32
+86
+89
+Termometro Digital Padrao
+37
+28
+45
+Lanterna Tatica LED Padrao
+79
+165
+251
+Canivete Suico Padrao
+182
+107
+87
+Isqueiro Padrao
+8
+26
+30
+Apito Emergencia Padrao
+16
+20
+23
+Bussola Padrao
+44
+65
+80
+Corda Paracord 10m Padrao
+43
+157
+278
+Cobertor Termico Padrao
+27
+68
+127
+Mosquetao Aluminio Padrao
+26
+53
+45
+Fita Isolante Padrao
+10
+70
+99
+Pilha AA Par Padrao
+13
+44
+41
+Guarda Chuva Compacto Padrao
+62
+310
+561
+Carteira Couro Padrao
+112
+96
+147
+Chaveiro Com Chaves Padrao
+49
+71
+72
+Relogio Pulso Padrao
+359
+81
+120
+Cadeado Segredo Padrao
+34
+108
+106
+Sacola Retornavel Padrao
+13
+56
+168
+Travesseiro Inflavel Padrao
+56
+86
+199
+Mascara Dormir Padrao
+24
+29
+76
+Protetor Auricular Padrao
+14
+10
+14
+Necessaire Vazia Padrao
+53
+133
+732
+Saco Estanque 5L Padrao
+68
+98
+229
+Mini Kit Costura Padrao
+21
+39
+66
+Oculos Grau Reserva Padrao
+429
+37
+193
+Lenco Papel Pacote Padrao
+5
+37
+68
+Porta Cartoes Padrao
+49
+50
+52
+Fita Metrica Bolso Padrao
+15
+34
+47
+Chave Fenda Multiuso Padrao
+51
+150
+109
+Pilha AAA Par Padrao
+13
+25
+22
+Cabo Lightning Padrao
+75
+38
+48
+Suporte Celular Padrao
+40
+90
+142
+Balanca Bagagem Padrao
+47
+99
+186
+Smartphone Compacto
+3029
+200
+138
+Notebook Compacto
+4874
+1669
+2026
+Carregador USB C Compacto
+117
+99
+102
+Cabo HDMI Compacto
+54
+128
+142
+Power Bank 10000mAh Compacto
+171
+210
+181
+Fone Bluetooth Compacto
+421
+56
+86
+Mouse Sem Fio Compacto
+119
+112
+150
+Teclado Compacto Compacto
+360
+547
+872
+HD Externo 1TB Compacto
+327
+190
+138
+Pendrive 64GB Compacto
+61
+17
+17
+Adaptador Tomada Compacto
+41
+58
+79
+Tablet Compacto
+1697
+568
+751
+Leitor Digital Kindle Compacto
+516
+200
+195
+Camera Compacta Compacto
+2139
+363
+429
+Tripe Portatil Compacto
+120
+386
+591
+Garrafa Termica 500ml Compacto
+114
+369
+562
+Marmita Plastica Compacto
+44
+222
+1134
+Talheres Inox Compacto
+32
+106
+101
+Barra Cereal Compacto
+7
+28
+48
+Pacote Castanhas 100g Compacto
+17
+96
+163
+Chocolate 90g Compacto
+14
+93
+118
+Cafe Soluvel Sache Compacto
+16
+50
+85
+Garrafa Agua 1L Compacto
+10
+1140
+925
+Isotonico 500ml Compacto
+11
+558
+600
+Biscoito Integral Compacto
+9
+153
+279
+Camiseta Algodao Compacto
+57
+197
+641
+Calca Jeans Compacto
+156
+668
+1777
+Casaco Corta Vento Compacto
+213
+333
+1112
+Par Meias Compacto
+25
+63
+166
+Cueca Boxer Compacto
+31
+83
+175
+Toalha Microfibra Compacto
+67
+162
+410
+Bone Esportivo Compacto
+80
+84
+534
+Oculos Sol Compacto
+327
+48
+240
+Chinelo Borracha Compacto
+47
+327
+740
+Tenis Corrida Compacto
+436
+654
+2950
+Capa Chuva Compacto
+46
+172
+418
+Luvas Termicas Compacto
+94
+109
+365
+Gorro La Compacto
+52
+93
+276
+Caderno A5 Compacto
+33
+249
+441
+Agenda Anual Compacto
+50
+357
+443
+Caneta Esferografica Compacto
+5
+13
+14
+Lapiseira 07 Compacto
+20
+17
+14
+Borracha Branca Compacto
+4
+18
+22
+Marca Texto Compacto
+9
+16
+25
+Bloco Notas Adesivo Compacto
+11
+53
+63
+Livro Bolso Compacto
+48
+250
+472
+Calculadora Cientifica Compacto
+98
+148
+197
+Grampeador Mini Compacto
+27
+91
+130
+Pasta Documentos Compacto
+22
+129
+389
+Regua 20cm Compacto
+7
+29
+32
+Escova Dentes Compacto
+19
+25
+46
+Creme Dental 90g Compacto
+10
+101
+119
+Fio Dental Compacto
+16
+26
+38
+Desodorante Rollon Compacto
+18
+77
+107
+Sabonete Liquido 100ml Compacto
+23
+113
+137
+Shampoo Frasco 100ml Compacto
+20
+110
+143
+Protetor Solar FPS50 Compacto
+74
+126
+162
+Repelente Insetos Compacto
+34
+132
+151
+Alcool Gel 70 100ml Compacto
+12
+123
+133
+Lenco Umedecido Compacto
+17
+185
+315
+Pente Bolso Compacto
+9
+18
+30
+Cortador Unhas Compacto
+21
+40
+30
+Protetor Labial Compacto
+22
+17
+21
+Kit Primeiros Socorros Compacto
+93
+228
+589
+Analgesico Caixa Compacto
+18
+27
+54
+Curativo Adesivo Compacto
+13
+25
+47
+Soro Fisiologico 100ml Compacto
+9
+101
+129
+Antisseptico Spray Compacto
+22
+75
+101
+Termometro Digital Compacto
+30
+33
+42
+Lanterna Tatica LED Compacto
+93
+148
+210
+Canivete Suico Compacto
+178
+94
+96
+Isqueiro Compacto
+8
+25
+29
+Apito Emergencia Compacto
+14
+16
+22
+Bussola Compacto
+48
+66
+74
+Corda Paracord 10m Compacto
+44
+158
+337
+Cobertor Termico Compacto
+29
+77
+104
+Mosquetao Aluminio Compacto
+24
+42
+46
+Fita Isolante Compacto
+12
+69
+85
+Pilha AA Par Compacto
+16
+54
+33
+Guarda Chuva Compacto Compacto
+71
+325
+477
+Carteira Couro Compacto
+130
+107
+128
+Chaveiro Com Chaves Compacto
+34
+73
+71
+Relogio Pulso Compacto
+469
+81
+122
+Cadeado Segredo Compacto
+31
+121
+103
+Sacola Retornavel Compacto
+13
+62
+161
+Travesseiro Inflavel Compacto
+49
+87
+251
+Mascara Dormir Compacto
+29
+25
+66
+Protetor Auricular Compacto
+12
+10
+15
+Necessaire Vazia Compacto
+54
+137
+621
+Saco Estanque 5L Compacto
+68
+98
+298
+Mini Kit Costura Compacto
+20
+41
+67
+Oculos Grau Reserva Compacto
+433
+39
+239
+Lenco Papel Pacote Compacto
+6
+36
+71
+Porta Cartoes Compacto
+51
+43
+63
+Fita Metrica Bolso Compacto
+17
+32
+52
+Chave Fenda Multiuso Compacto
+40
+134
+129
+Pilha AAA Par Compacto
+13
+23
+29
+Cabo Lightning Compacto
+60
+33
+57
+Suporte Celular Compacto
+35
+99
+155
+Balanca Bagagem Compacto
+53
+97
+189
+Smartphone Reforcado
+2211
+211
+124
+Notebook Reforcado
+5190
+1982
+2391
+Carregador USB C Reforcado
+126
+96
+82
+Cabo HDMI Reforcado
+42
+121
+147
+Power Bank 10000mAh Reforcado
+195
+237
+168
+Fone Bluetooth Reforcado
+357
+62
+79
+Mouse Sem Fio Reforcado
+147
+92
+125
+Teclado Compacto Reforcado
+260
+452
+689
+HD Externo 1TB Reforcado
+404
+191
+131
+Pendrive 64GB Reforcado
+47
+16
+17
+Adaptador Tomada Reforcado
+43
+63
+68
+Tablet Reforcado
+1691
+462
+619
+Leitor Digital Kindle Reforcado
+507
+155
+200
+Camera Compacta Reforcado
+2111
+381
+476
+Tripe Portatil Reforcado
+158
+377
+695
+Garrafa Termica 500ml Reforcado
+99
+359
+617
+Marmita Plastica Reforcado
+42
+225
+892
+Talheres Inox Reforcado
+26
+106
+114
+Barra Cereal Reforcado
+7
+30
+36
+Pacote Castanhas 100g Reforcado
+20
+94
+148
+Chocolate 90g Reforcado
+13
+93
+132
+Cafe Soluvel Sache Reforcado
+13
+56
+86
+Garrafa Agua 1L Reforcado
+12
+981
+1100
+Isotonico 500ml Reforcado
+9
+541
+624
+Biscoito Integral Reforcado
+10
+137
+302
+Camiseta Algodao Reforcado
+71
+201
+769
+Calca Jeans Reforcado
+149
+550
+1746
+Casaco Corta Vento Reforcado
+201
+318
+994
+Par Meias Reforcado
+21
+67
+193
+Cueca Boxer Reforcado
+29
+67
+177
+Toalha Microfibra Reforcado
+62
+154
+462
+Bone Esportivo Reforcado
+91
+108
+594
+Oculos Sol Reforcado
+357
+53
+224
+Chinelo Borracha Reforcado
+48
+348
+913
+Tenis Corrida Reforcado
+496
+506
+2426
+Capa Chuva Reforcado
+49
+213
+425
+Luvas Termicas Reforcado
+82
+101
+352
+Gorro La Reforcado
+51
+100
+302
+Caderno A5 Reforcado
+37
+254
+411
+Agenda Anual Reforcado
+49
+305
+470
+Caneta Esferografica Reforcado
+4
+14
+17
+Lapiseira 07 Reforcado
+19
+19
+18
+Borracha Branca Reforcado
+4
+19
+18
+Marca Texto Reforcado
+9
+19
+27
+Bloco Notas Adesivo Reforcado
+15
+42
+64
+Livro Bolso Reforcado
+61
+270
+373
+Calculadora Cientifica Reforcado
+94
+128
+197
+Grampeador Mini Reforcado
+26
+84
+121
+Pasta Documentos Reforcado
+17
+142
+399
+Regua 20cm Reforcado
+7
+26
+29
+Escova Dentes Reforcado
+16
+26
+45
+Creme Dental 90g Reforcado
+12
+126
+120
+Fio Dental Reforcado
+15
+25
+33
+Desodorante Rollon Reforcado
+19
+95
+119
+Sabonete Liquido 100ml Reforcado
+28
+109
+137
+Shampoo Frasco 100ml Reforcado
+27
+117
+143
+Protetor Solar FPS50 Reforcado
+58
+167
+172
+Repelente Insetos Reforcado
+30
+121
+169
+Alcool Gel 70 100ml Reforcado
+13
+96
+150
+Lenco Umedecido Reforcado
+18
+164
+257
+Pente Bolso Reforcado
+11
+21
+33
+Cortador Unhas Reforcado
+19
+34
+29
+Protetor Labial Reforcado
+27
+14
+21
+Kit Primeiros Socorros Reforcado
+85
+282
+646
+Analgesico Caixa Reforcado
+22
+35
+53
+Curativo Adesivo Reforcado
+14
+25
+59
+Soro Fisiologico 100ml Reforcado
+9
+126
+116
+Antisseptico Spray Reforcado
+25
+80
+114
+Termometro Digital Reforcado
+37
+28
+47
+Lanterna Tatica LED Reforcado
+89
+174
+221
+Canivete Suico Reforcado
+196
+93
+80
+Isqueiro Reforcado
+9
+23
+24
+Apito Emergencia Reforcado
+17
+16
+28
+Bussola Reforcado
+51
+63
+75
+Corda Paracord 10m Reforcado
+45
+160
+370
+Cobertor Termico Reforcado
+26
+58
+114
+Mosquetao Aluminio Reforcado
+30
+52
+58
+Fita Isolante Reforcado
+11
+68
+92
+Pilha AA Par Reforcado
+16
+49
+38
+Guarda Chuva Compacto Reforcado
+59
+299
+619
+Carteira Couro Reforcado
+108
+99
+152
+Chaveiro Com Chaves Reforcado
+48
+86
+75
+Relogio Pulso Reforcado
+381
+79
+122
+Cadeado Segredo Reforcado
+40
+128
+85
+Sacola Retornavel Reforcado
+13
+60
+164
+Travesseiro Inflavel Reforcado
+56
+106
+214
+Mascara Dormir Reforcado
+22
+27
+75
+Protetor Auricular Reforcado
+12
+11
+18
+Necessaire Vazia Reforcado
+39
+136
+662
+Saco Estanque 5L Reforcado
+55
+83
+273
+Mini Kit Costura Reforcado
+19
+45
+56
+Oculos Grau Reserva Reforcado
+309
+46
+226
+Lenco Papel Pacote Reforcado
+6
+41
+65
+Porta Cartoes Reforcado
+47
+43
+53
+Fita Metrica Bolso Reforcado
+12
+40
+53
+Chave Fenda Multiuso Reforcado
+47
+121
+123
+Pilha AAA Par Reforcado
+13
+28
+27
+Cabo Lightning Reforcado
+66
+34
+58
+Suporte Celular Reforcado
+33
+85
+145
+Balanca Bagagem Reforcado
+52
+117
+170
+Smartphone Leve
+3118
+185
+143
+Notebook Leve
+5010
+1742
+2334
+Carregador USB C Leve
+135
+95
+81
+Cabo HDMI Leve
+49
+114
+175
+Power Bank 10000mAh Leve
+174
+261
+172
+Fone Bluetooth Leve
+347
+60
+86
+Mouse Sem Fio Leve
+146
+106
+142
+Teclado Compacto Leve
+344
+519
+877
+HD Externo 1TB Leve
+421
+166
+143
+Pendrive 64GB Leve
+54
+17
+14
+Adaptador Tomada Leve
+34
+67
+66
+Tablet Leve
+1715
+516
+774
+Leitor Digital Kindle Leve
+584
+205
+218
+Camera Compacta Leve
+2096
+366
+465
+Tripe Portatil Leve
+164
+459
+593
+Garrafa Termica 500ml Leve
+85
+368
+537
+Marmita Plastica Leve
+49
+254
+1056
+Talheres Inox Leve
+37
+107
+125
+Barra Cereal Leve
+6
+34
+35
+Pacote Castanhas 100g Leve
+19
+108
+175
+Chocolate 90g Leve
+13
+101
+126
+Cafe Soluvel Sache Leve
+18
+46
+76
+Garrafa Agua 1L Leve
+9
+1198
+1113
+Isotonico 500ml Leve
+11
+504
+486
+Biscoito Integral Leve
+9
+164
+273
+Camiseta Algodao Leve
+66
+166
+769
+Calca Jeans Leve
+155
+602
+1458
+Casaco Corta Vento Leve
+265
+314
+1128
+Par Meias Leve
+28
+73
+213
+Cueca Boxer Leve
+31
+78
+149
+Toalha Microfibra Leve
+56
+137
+435
+Bone Esportivo Leve
+76
+113
+490
+Oculos Sol Leve
+319
+46
+261
+Chinelo Borracha Leve
+54
+292
+858
+Tenis Corrida Leve
+448
+668
+2586
+Capa Chuva Leve
+50
+179
+368
+Luvas Termicas Leve
+101
+113
+349
+Gorro La Leve
+50
+91
+257
+Caderno A5 Leve
+41
+268
+423
+Agenda Anual Leve
+52
+280
+551
+Caneta Esferografica Leve
+5
+11
+17
+Lapiseira 07 Leve
+18
+15
+18
+Borracha Branca Leve
+3
+23
+19
+Marca Texto Leve
+7
+17
+23
+Bloco Notas Adesivo Leve
+13
+40
+53
+Livro Bolso Leve
+64
+249
+403
+Calculadora Cientifica Leve
+87
+117
+201
+Grampeador Mini Leve
+23
+95
+114
+Pasta Documentos Leve
+21
+125
+320
+Regua 20cm Leve
+7
+30
+27
+Escova Dentes Leve
+19
+25
+47
+Creme Dental 90g Leve
+11
+125
+99
+Fio Dental Leve
+15
+25
+38
+Desodorante Rollon Leve
+20
+100
+99
+Sabonete Liquido 100ml Leve
+21
+124
+117
+Shampoo Frasco 100ml Leve
+21
+124
+137
+Protetor Solar FPS50 Leve
+64
+168
+168
+Repelente Insetos Leve
+33
+140
+146
+Alcool Gel 70 100ml Leve
+14
+121
+136
+Lenco Umedecido Leve
+17
+178
+266
+Pente Bolso Leve
+9
+19
+30
+Cortador Unhas Leve
+19
+35
+23
+Protetor Labial Leve
+22
+16
+20
+Kit Primeiros Socorros Leve
+77
+282
+559
+Analgesico Caixa Leve
+21
+27
+50
+Curativo Adesivo Leve
+14
+28
+53
+Soro Fisiologico 100ml Leve
+10
+117
+118
+Antisseptico Spray Leve
+23
+74
+104
+Termometro Digital Leve
+40
+35
+50
+Lanterna Tatica LED Leve
+111
+177
+208
+Canivete Suico Leve
+205
+90
+93
+Isqueiro Leve
+8
+20
+29
+Apito Emergencia Leve
+15
+20
+27
+Bussola Leve
+53
+63
+89
+Corda Paracord 10m Leve
+47
+151
+337
+Cobertor Termico Leve
+22
+77
+126
+Mosquetao Aluminio Leve
+27
+42
+55
+Fita Isolante Leve
+11
+64
+79
+Pilha AA Par Leve
+17
+51
+35
+Guarda Chuva Compacto Leve
+59
+314
+463
+Carteira Couro Leve
+126
+85
+142
+Chaveiro Com Chaves Leve
+39
+75
+72
+Relogio Pulso Leve
+441
+85
+100
+Cadeado Segredo Leve
+30
+102
+102
+Sacola Retornavel Leve
+17
+53
+153
+Travesseiro Inflavel Leve
+47
+97
+203
+Mascara Dormir Leve
+29
+23
+66
+Protetor Auricular Leve
+12
+11
+16
+Necessaire Vazia Leve
+50
+107
+684
+Saco Estanque 5L Leve
+60
+79
+254
+Mini Kit Costura Leve
+17
+37
+58
+Oculos Grau Reserva Leve
+343
+35
+235
+Lenco Papel Pacote Leve
+6
+35
+77
+Porta Cartoes Leve
+47
+52
+63
+Fita Metrica Bolso Leve
+12
+40
+40
+Chave Fenda Multiuso Leve
+36
+153
+139
+Pilha AAA Par Leve
+14
+28
+28
+Cabo Lightning Leve
+66
+32
+44
+Suporte Celular Leve
+34
+97
+151
+Balanca Bagagem Leve
+65
+129
+145
+Smartphone Pro
+2969
+182
+128
+Notebook Pro
+4768
+1812
+2154
+Carregador USB C Pro
+118
+84
+84
+Cabo HDMI Pro
+47
+101
+156
+Power Bank 10000mAh Pro
+218
+228
+178
+Fone Bluetooth Pro
+412
+63
+76
+Mouse Sem Fio Pro
+118
+90
+139
+Teclado Compacto Pro
+335
+523
+703
+HD Externo 1TB Pro
+440
+176
+157
+Pendrive 64GB Pro
+58
+15
+18
+Adaptador Tomada Pro
+38
+65
+76
+Tablet Pro
+2272
+530
+603
+Leitor Digital Kindle Pro
+483
+179
+186
+Camera Compacta Pro
+2112
+287
+469
+Tripe Portatil Pro
+136
+420
+539
+Garrafa Termica 500ml Pro
+112
+280
+671
+Marmita Plastica Pro
+48
+237
+990
+Talheres Inox Pro
+31
+95
+125
+Barra Cereal Pro
+7
+31
+46
+Pacote Castanhas 100g Pro
+20
+103
+165
+Chocolate 90g Pro
+11
+85
+100
+Cafe Soluvel Sache Pro
+18
+49
+89
+Garrafa Agua 1L Pro
+11
+963
+1007
+Isotonico 500ml Pro
+9
+541
+566
+Biscoito Integral Pro
+7
+140
+272
+Camiseta Algodao Pro
+66
+178
+696
+Calca Jeans Pro
+187
+631
+1442
+Casaco Corta Vento Pro
+195
+373
+1068
+Par Meias Pro
+28
+71
+211
+Cueca Boxer Pro
+36
+69
+171
+Toalha Microfibra Pro
+50
+149
+500
+Bone Esportivo Pro
+85
+96
+589
+Oculos Sol Pro
+392
+44
+220
+Chinelo Borracha Pro
+52
+365
+854
+Tenis Corrida Pro
+496
+625
+2858
+Capa Chuva Pro
+53
+206
+406
+Luvas Termicas Pro
+85
+110
+300
+Gorro La Pro
+42
+101
+300
+Caderno A5 Pro
+33
+259
+416
+Agenda Anual Pro
+57
+283
+552
+Caneta Esferografica Pro
+6
+14
+13
+Lapiseira 07 Pro
+18
+18
+14
+Borracha Branca Pro
+4
+19
+23
+Marca Texto Pro
+9
+21
+23
+Bloco Notas Adesivo Pro
+12
+46
+66
+Livro Bolso Pro
+52
+266
+398
+Calculadora Cientifica Pro
+109
+133
+189
+Grampeador Mini Pro
+21
+97
+113
+Pasta Documentos Pro
+21
+120
+414
+Regua 20cm Pro
+9
+26
+29
+Escova Dentes Pro
+16
+23
+54
+Creme Dental 90g Pro
+13
+119
+102
+Fio Dental Pro
+13
+27
+41
+Desodorante Rollon Pro
+20
+78
+127
+Sabonete Liquido 100ml Pro
+29
+112
+146
+Shampoo Frasco 100ml Pro
+21
+135
+121
+Protetor Solar FPS50 Pro
+67
+166
+152
+Repelente Insetos Pro
+33
+129
+142
+Alcool Gel 70 100ml Pro
+10
+109
+119
+Lenco Umedecido Pro
+19
+160
+249
+Pente Bolso Pro
+11
+23
+33
+Cortador Unhas Pro
+21
+32
+24
+Protetor Labial Pro
+26
+17
+18
+Kit Primeiros Socorros Pro
+96
+246
+547
+Analgesico Caixa Pro
+16
+29
+63
+Curativo Adesivo Pro
+13
+28
+52
+Soro Fisiologico 100ml Pro
+8
+107
+117
+Antisseptico Spray Pro
+23
+76
+108
+Termometro Digital Pro
+36
+27
+53
+Lanterna Tatica LED Pro
+98
+146
+219
+Canivete Suico Pro
+180
+88
+86
+Isqueiro Pro
+9
+21
+25
+Apito Emergencia Pro
+17
+16
+30
+Bussola Pro
+39
+58
+78
+Corda Paracord 10m Pro
+50
+148
+312
+Cobertor Termico Pro
+26
+70
+131
+Mosquetao Aluminio Pro
+27
+40
+57
+Fita Isolante Pro
+11
+72
+97
+Pilha AA Par Pro
+16
+54
+35
+Guarda Chuva Compacto Pro
+56
+306
+593
+Carteira Couro Pro
+101
+102
+144
+Chaveiro Com Chaves Pro
+45
+81
+74
+Relogio Pulso Pro
+333
+90
+113
+Cadeado Segredo Pro
+34
+98
+90
+Sacola Retornavel Pro
+13
+65
+146
+Travesseiro Inflavel Pro
+56
+100
+202
+Mascara Dormir Pro
+29
+24
+65
+Protetor Auricular Pro
+14
+12
+15
+Necessaire Vazia Pro
+40
+120
+792
+Saco Estanque 5L Pro
+63
+105
+261
+Mini Kit Costura Pro
+22
+42
+62
+Oculos Grau Reserva Pro
+427
+42
+239
+Lenco Papel Pacote Pro
+7
+32
+75
+Porta Cartoes Pro
+53
+47
+54
+Fita Metrica Bolso Pro
+12
+38
+44
+Chave Fenda Multiuso Pro
+46
+132
+132
+Pilha AAA Par Pro
+13
+23
+29
+Cabo Lightning Pro
+64
+42
+48
+Suporte Celular Pro
+43
+101
+127
+Balanca Bagagem Pro
+61
+110
+182
+Smartphone Reserva
+2760
+225
+113
+Notebook Reserva
+4870
+2042
+2003
+Carregador USB C Reserva
+110
+96
+91
+Cabo HDMI Reserva
+46
+118
+162
+Power Bank 10000mAh Reserva
+199
+272
+162
+Fone Bluetooth Reserva
+395
+59
+85
+Mouse Sem Fio Reserva
+133
+104
+127
+Teclado Compacto Reserva
+271
+538
+787
+HD Externo 1TB Reserva
+386
+182
+137
+Pendrive 64GB Reserva
+49
+16
+18
+Adaptador Tomada Reserva
+34
+70
+73
+Tablet Reserva
+1780
+566
+673
+Leitor Digital Kindle Reserva
+643
+181
+176
+Camera Compacta Reserva
+2430
+369
+448
+Tripe Portatil Reserva
+141
+377
+638
+Garrafa Termica 500ml Reserva
+111
+358
+646
+Marmita Plastica Reserva
+47
+240
+1081
+Talheres Inox Reserva
+32
+84
+106
+Barra Cereal Reserva
+6
+34
+36
+Pacote Castanhas 100g Reserva
+19
+106
+183

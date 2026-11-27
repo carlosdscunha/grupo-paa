@@ -1,0 +1,35 @@
+Informe números inteiros:
+    Quantidade de itens n:     Máximo de peso W =      Máximo de volume V =  
+Informe os dados dos itens:
+  Nome do item: :     Valor: R$      Peso:      Volume:  
+  Nome do item: :     Valor: R$      Peso:      Volume:  
+  Nome do item: :     Valor: R$      Peso:      Volume:  
+
+RÁDIO   (valores em R$)
+           v=0     v=1     v=2     v=3
+w=0          0       0       0       0
+w=1          0       0       0       0
+w=2          0       0       0       0
+w=3          0       0       0       0
+w=4          0    3000    3000    3000
+
+NOTEBOOK   (valores em R$)
+           v=0     v=1     v=2     v=3
+w=0          0       0       0       0
+w=1          0       0       0       0
+w=2          0       0       0       0
+w=3          0    2000    2000    2000
+w=4          0    3000    3000    3000
+
+VIOLÃO   (valores em R$)
+           v=0     v=1     v=2     v=3
+w=0          0       0       0       0
+w=1          0    1500    1500    1500
+w=2          0    1500    1500    1500
+w=3          0    2000    2000    2000
+w=4          0    3000    3500    3500
+
+Z = 3500
+Xi = (0, 1, 1)
+Levou: NOTEBOOK, VIOLÃO
+

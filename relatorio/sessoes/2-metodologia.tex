@@ -1,5 +1,21 @@
 \chapter{Metodologia}
 \label{chap:metodo}
 
-Explicação de como a técnica escolhida foi empregada para resolver o problema
-(representação do problema, demonstração visual de um exemplo da aplicação, implementação)
+\section{Representação do Problema}
+
+Este trabalho é para escolher automaticamente os objetos mais caros, respeitando os máximos de capacidade de peso e de volume que cabem na mochila, implementando a estrutura do objeto na Listagem~\ref{lst:objeto}.
+
+Foi escolhida a tabela com as variáveis de índice:
+$$dp[i][w][v] = \text{o melhor valor possível utilizando os } i \text{ primeiros itens, com } w \text{ de peso e } v \text{ de volume.}$$
+
+Onde $i$ é o item, $w$ é o peso disponível e $v$ é o volume disponível, seguindo a notação do modelo do Capítulo~\ref{chap:introducao} para
+$$M = 2\text{, onde } N \to n\text{, } P_i \to \text{valor, } A_{i1} \to \text{peso, } A_{i2} \to \text{volume, } B_1 \to W \text{ e } B_2 \to V.$$
+
+\textbf{Obs.:} As duas variáveis têm o mesmo texto, como $(W \neq w)$ e $(V \neq v)$, onde maiúsculo são as capacidades da mochila e minúsculo são o peso e o volume disponíveis na célula.
+
+\begin{lstlisting}[caption={Estrutura do objeto}, label={lst:objeto}]
+typedef struct {
+    char nome[40];
+    int valor, peso, volume;
+} Objeto;
+\end{lstlisting}

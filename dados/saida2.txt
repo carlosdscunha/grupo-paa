@@ -1,0 +1,36 @@
+Informe números inteiros:
+    Quantidade de itens n:     Máximo de peso W =      Máximo de volume V =  
+Informe os dados dos itens:
+  Nome do item: :     Valor: R$      Peso:      Volume:  
+  Nome do item: :     Valor: R$      Peso:      Volume:  
+  Nome do item: :     Valor: R$      Peso:      Volume:  
+  Nome do item: :     Valor: R$      Peso:      Volume:  
+  Nome do item: :     Valor: R$      Peso:      Volume:  
+  Nome do item: :     Valor: R$      Peso:      Volume:  
+  Nome do item: :     Valor: R$      Peso:      Volume:  
+  Nome do item: :     Valor: R$      Peso:      Volume:  
+  Nome do item: :     Valor: R$      Peso:      Volume:  
+  Nome do item: :     Valor: R$      Peso:      Volume:  
+  Nome do item: :     Valor: R$      Peso:      Volume:  
+  Nome do item: :     Valor: R$      Peso:      Volume:  
+  Nome do item: :     Valor: R$      Peso:      Volume:  
+  Nome do item: :     Valor: R$      Peso:      Volume:  
+  Nome do item: :     Valor: R$      Peso:      Volume:  
+  Nome do item: :     Valor: R$      Peso:      Volume:  
+  Nome do item: :     Valor: R$      Peso:      Volume:  
+  Nome do item: :     Valor: R$      Peso:      Volume:  
+  Nome do item: :     Valor: R$      Peso:      Volume:  
+  Nome do item: :     Valor: R$      Peso:      Volume:  
+  Nome do item: :     Valor: R$      Peso:      Volume:  
+  Nome do item: :     Valor: R$      Peso:      Volume:  
+  Nome do item: :     Valor: R$      Peso:      Volume:  
+  Nome do item: :     Valor: R$      Peso:      Volume:  
+  Nome do item: :     Valor: R$      Peso:      Volume:  
+  Nome do item: :     Valor: R$      Peso:      Volume:  
+  Nome do item: :     Valor: R$      Peso:      Volume:  
+  Nome do item: :     Valor: R$      Peso:      Volume:  
+  Nome do item: :     Valor: R$      Peso:      Volume:  
+  Nome do item: :     Valor: R$      Peso:      Volume:  
+
+Z = 6678
+Levou: Smartphone Padrao, Fone Bluetooth Padrao, HD Externo 1TB Padrao, Pendrive 64GB Padrao, Leitor Digital Kindle Padrao, Camera Compacta Padrao, 
