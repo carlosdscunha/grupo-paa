@@ -98,17 +98,15 @@ int main(void) {
 
     int ***dp = mochila_multidimensional(itens, n, W, V);
 
-
     for (int i = 0; i < n; i++) {
         Objeto item = itens[i];
-        printf("\n%s", item.nome);
-        for (int v = 0; v <= V; v++) { printf("   %4d   ", v); }
+        printf("\n%s   (valores em R$)\n", item.nome);
+        printf("      ");
+        for (int v = 0; v <= V; v++) { printf("%7s%d", "v=", v); }
         printf("\n");
         for (int w = 0; w <= W; w++) {
-            printf("w = %-4d",w);
-            for (int v = 0; v <= V; v++) {
-                printf("  R$ %-4d  ",dp[i+1][w][v]);
-            }
+            printf("w=%-4d", w);
+            for (int v = 0; v <= V; v++) { printf("%8d", dp[i + 1][w][v]); }
             printf("\n");
         }
     }
@@ -129,6 +127,10 @@ int main(void) {
     printf("Xi = (");
     for (int i = 0; i < n; i++) printf("%d%s", x[i], (i < n - 1) ? ", " : "");
     printf(")\n");
+
+    printf("Levou: ");
+    for (int i = 0; i < n; i++)
+        if (x[i] == 1) printf("%s%s", itens[i].nome, (i < n - 1) ? ", " : "\n");
 
     liberar_dp(dp, n, w_aux);
     free(itens);
