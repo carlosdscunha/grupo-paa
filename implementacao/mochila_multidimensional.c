@@ -2,6 +2,10 @@
 #include <stdlib.h>
 #include <string.h>
 
+#ifdef _WIN32
+#include <windows.h>
+#endif
+
 #define max(a, b) (((a) > (b)) ? (a) : (b))
 
 typedef struct {
@@ -76,6 +80,10 @@ void lido_int(char mens[], int *var) {
 const char tipos_camadas[3][8] = {"Valores", "Pesos", "Volumes"};
 
 int main(void) {
+#ifdef _WIN32
+    SetConsoleOutputCP(CP_UTF8); // Melhora Visual na tela sem texto estranho
+#endif
+
     int n = 0, W = 0, V = 0;
 
     printf("Informe números inteiros:\n");
