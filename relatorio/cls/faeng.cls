@@ -14,7 +14,7 @@
 %% Identificação
 %%========================================================================
 \NeedsTeXFormat{LaTeX2e}
-\ProvidesClass{faeng}[2019/02/03 v1.0 Classe FAENG]
+\ProvidesClass{cls/faeng}[2019/02/03 v1.0 Classe FAENG]
 
 %%========================================================================
 %% Declaração de opções

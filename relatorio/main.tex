@@ -18,7 +18,7 @@
 %% ------------------------------------------------------------------------
 
 
-\documentclass[relatoriodisciplinaPAA/ec]{faeng}
+\documentclass[relatoriodisciplinaPAA/ec]{cls/faeng}
 %% Disciplina:
 %%   relatoriodisciplinaSD:                 Sistemas Digitais
 %%   relatoriodisciplinaEletrotecnica:      Eletrotecnica
@@ -84,7 +84,9 @@
            {ê}{{\^e}}1 {í}{{\'i}}1 {ó}{{\'o}}1 {õ}{{\~o}}1 {ô}{{\^o}}1 {ú}{{\'u}}1
 }
 
-
+\usepackage{tcolorbox}
+\newtcbox{\codigo}{on line, colback=gray!10, colframe=gray!30, boxrule=0.5pt, arc=2pt, boxsep=0pt, left=2pt, right=2pt, top=1.5pt, bottom=1.5pt, fontupper=\ttfamily\small}
+\renewcommand{\lstlistingname}{Listagem}
 
 %% ========================================================================
 %% Informações de dados para CAPA e FOLHA DE ROSTO
@@ -220,7 +222,7 @@
 %% ------------------------------------------------------------------------
 % \listasiglas{abreviaturas}
 %% ========================================================================
-
+\lstlistoflistings
 %% ========================================================================
 %% inserir o sumario
 %% ------------------------------------------------------------------------

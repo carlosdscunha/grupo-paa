@@ -13,7 +13,7 @@ $$M = 2\text{, onde } N \to n\text{, } P_i \to \text{valor, } A_{i1} \to \text{p
 
 \textbf{Obs.:} As duas variáveis têm o mesmo texto, como $(W \neq w)$ e $(V \neq v)$, onde maiúsculo são as capacidades da mochila e minúsculo são o peso e o volume disponíveis na célula.
 
-\begin{lstlisting}[caption={Estrutura do objeto}, label={lst:objeto}]
+\begin{lstlisting}[caption={Estrutura do objeto.}, label={lst:objeto}]
 typedef struct {
     char nome[40];
     int valor, peso, volume;
@@ -28,7 +28,8 @@ Foram utilizados $3$ itens e o máximo de capacidades com os mesmos valores da t
 \begin{table}[H]
     \centering
     \begin{tabular}{c}
-        \textbf{\texttt{dp[3][4][3] = 3500}} \\[6pt]
+
+        $\mathbf{dp[3][4][3] = \textbf{max\{}3000, 2000 + 1500\textbf{\}} = 3500}$ \\[6pt]
         $
             \begin{NiceArray}{w{c}{1.3cm}|*{4}{w{c}{1.3cm}}}[cell-space-limits=10pt]
                 \CodeBefore
@@ -64,3 +65,24 @@ Foram utilizados $3$ itens e o máximo de capacidades com os mesmos valores da t
 
 \section{Implementação}
 
+O algoritmo da Mochila Multidimensional foi adaptado da clássica Mochila $0-1$.
+A linguagem escolhida é \codigo{C}, sem bibliotecas, e é pura.
+A clássica tem duas dimensões e a multidimensional faz o gerenciamento de mais dimensões. Seguindo como funciona a implementação:
+
+\subsection{Programação Dinâmica}
+Foi utilizada a tabela 3D de programação dinâmica com matrizes \codigo{W} por \codigo{V}, implementando três laços de capacidades como \codigo{dp[n][W][V]}. Para criar o ponteiro de matriz na função \codigo{gera\_dp()}, foi feita a alocação das matrizes de inteiros por três funções \codigo{calloc}, de \codigo{n+1} até \codigo{V+1}, na Listagem~\ref{lst:pd}.
+
+\begin{lstlisting}[caption={Função da programação dinâmica para alocação das matrizes.}, label={lst:pd}]
+int ***gera_dp(int n, int W, int V) {
+    int ***novo_dp = (int ***) calloc(n + 1, sizeof(int **));
+    for (int i = 0; i <= n; i++) {
+        novo_dp[i] = (int **) calloc(W + 1, sizeof(int *));
+        for (int j = 0; j <= W; j++)
+            novo_dp[i][j] = (int *) calloc(V + 1, sizeof(int));
+    }
+
+    return novo_dp;
+}
+\end{lstlisting}
+
+\subsection{Mochila Multidimensional}
