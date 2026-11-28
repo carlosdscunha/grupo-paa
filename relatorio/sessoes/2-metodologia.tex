@@ -19,3 +19,48 @@ typedef struct {
     int valor, peso, volume;
 } Objeto;
 \end{lstlisting}
+
+\section{Demonstração Visual de um Exemplo}
+
+A tabela é 3D, com três dimensões. Cada dimensão funciona como o corte de uma camada de objeto como $n$, para facilitar a visualização das células entre a linha de $w$ e a coluna de $v$, exibindo o valor de cada célula.
+Foram utilizados $3$ itens e o máximo de capacidades com os mesmos valores da tabela 2D de \citeonline[cap. 9]{bhargava2017}, como exemplo da tabela de um objeto na última linha, mostrado na Tabela~\ref{tab:tabela_wv}:
+
+\begin{table}[H]
+    \centering
+    \begin{tabular}{c}
+        \textbf{\texttt{dp[3][4][3] = 3500}} \\[6pt]
+        $
+            \begin{NiceArray}{w{c}{1.3cm}|*{4}{w{c}{1.3cm}}}[cell-space-limits=10pt]
+                \CodeBefore
+                % (e-acima) -- (e-abaixo) -- (d-abaixo) -- (d-acima)
+                \tikz \fill[green!15] (1-|1) -- (last-|1) -- (last-|2) -- (2-|2) -- cycle;
+                % (e-acima) -- (d-acima) -- (d-abaixo) -- (e-abaixo)
+                \tikz \fill[blue!15] (1-|1) -- (1-|last) -- (2-|last) -- (2-|2) -- cycle;
+                \tikz \fill[black!15] (2-|2) -- (2-|last) -- (last-|last) -- (last-|2) -- cycle;
+                \cellcolor{red!30}{6-5}
+                \Body
+                \rule[-5pt]{0pt}{20pt} \diagbox{\raisebox{5pt}{\hspace{8pt}\text{\large $w$}}}{\raisebox{-15pt}{\text{\large $v$}\hspace{8pt}}} & \mathbf{0} & \mathbf{1} & \mathbf{2} & \mathbf{3}    \\
+                \hline
+                \mathbf{0}                                                                                                                      & 0          & 0          & 0          & 0             \\
+                \hline
+                \mathbf{1}                                                                                                                      & 0          & 1500       & 1500       & 1500          \\
+                \hline
+                \mathbf{2}                                                                                                                      & 0          & 1500       & 1500       & 1500          \\
+                \hline
+                \mathbf{3}                                                                                                                      & 0          & 2000       & 2000       & 2000          \\
+                \hline
+                \mathbf{4}                                                                                                                      & 0          & 3000       & 3500       & \mathbf{3500}
+                \CodeAfter
+                \begin{tikzpicture}[->, >=stealth, thick]
+                    \draw[blue!80!black, shorten <= 5pt, shorten >= 7pt] (6-4) to[bend right=35] (6-5);
+                    \draw[green!60!black, shorten <= 15pt, shorten >= 7pt] (4-5) to[bend left=35] (6-5);
+                \end{tikzpicture}
+            \end{NiceArray}
+        $
+    \end{tabular}
+    \caption{Exemplo de um objeto na última linha.}
+    \label{tab:tabela_wv}
+\end{table}
+
+\section{Implementação}
+
