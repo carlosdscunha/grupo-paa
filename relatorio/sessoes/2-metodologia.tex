@@ -90,7 +90,7 @@ Foram utilizados $3$ itens e o máximo de capacidades com os mesmos valores e pe
 \section{Implementação}
 
 O algoritmo da Mochila Multidimensional foi adaptado da clássica Mochila 0-1.
-A linguagem escolhida é C, utilizando a biblioteca padrão.
+A linguagem escolhida é C, utilizando as bibliotecas padrão.
 A clássica controla só uma restrição (o peso), e a multidimensional controla mais de uma (aqui, peso e volume). Seguindo como funciona a implementação:
 
 \subsection{Programação Dinâmica}
@@ -111,16 +111,16 @@ int ***gera_dp(int n, int W, int V) {
 
 \subsection{Mochila Multidimensional}
 
-Foi implementada uma função \codigo{mochila\_multidimensional} com retorno ponteiro para a \codigo{main} e para imprimir as tabelas, na Listagem~\ref{lst:mochila}.
-Ela recebe como parâmentos os objetos \codigo{itens}, $n$ é a quantidade de itens e as variáveis de capacidades (\codigo{W} e \codigo{V})  para gerar \codigo{dp} e para os laços.
-Foram os três laços aninhados para as capacidades disponíveis, e nas matrizes do \codigo{dp} preenchemos itens calculado a tabela de forma  \textit{bottom-up} e verificar valores o item \codigo{i}, cabe em \codigo{w} e em \codigo{v}, como segue abaixo:
+Foi implementada uma função \codigo{mochila\_multidimensional} com retorno em ponteiro para a \codigo{main} e para imprimir as tabelas, na Listagem~\ref{lst:mochila}.
+Ela recebe como parâmetros os objetos \codigo{itens}, $n$ é a quantidade de itens e as variáveis de capacidades (\codigo{W} e \codigo{V}) para gerar \codigo{dp} e para os laços.
+Foram três laços aninhados para as capacidades disponíveis, e nas matrizes da \codigo{dp} preenchemos os itens calculando a tabela de forma \textit{bottom-up} e verificando se os valores do item \codigo{i} cabem em \codigo{w} e em \codigo{v}, como segue abaixo:
 \begin{itemize}
-    \item \textbf{Perguntar se cabe:} para verificar os valores negativos ou positivos, $w - \text{peso}_i$ e $v - \text{volume}_i$ para cabe ou não;
+    \item \textbf{Perguntar se cabe:} para verificar os valores negativos ou positivos, $w - \text{peso}_i$ e $v - \text{volume}_i$ para saber se cabe ou não;
     \item \textbf{Se não cabe:} copia o valor da camada anterior $dp[i-1][w][v]$;
     \item \textbf{Se cabe:} compara $\max\{\text{não levar}, \text{levar}\}$.
 \end{itemize}
 
-os laços terminam foram preenchemos e retornam ponteiro de \codigo{dp}.
+Os laços terminam depois de preenchidos, retornam o ponteiro de \codigo{dp} e a tabela volta para a \codigo{main} para imprimir.
 
 \begin{lstlisting}[caption={Função da Mochila Multidimensional em ponteiro.}, label={lst:mochila}]
 int ***mochila_multidimensional(Objeto itens[], int n, int W, int V) {
@@ -142,4 +142,32 @@ int ***mochila_multidimensional(Objeto itens[], int n, int W, int V) {
 }
 \end{lstlisting}
 
+\subsection{Escolha dos Itens}
+
+Ao final da programação dinâmica, olhando a última célula, escolheu o maior valor $Z = dp[n][W][V]$ e $X_i$ para os itens escolhidos na mochila, na Listagem~\ref{lst:escolha}. O laço vai de $i = n$ até $1$, se o valor for igual ($dp[i][W][V] == dp[i - 1][W][V]$), o item não foi levado ($X_i = 0$). Se mudou, o item foi levado ($X_i = 1$). Se o item foi levado, tira o peso e o volume de $W$ e $V$, e continua olhando o item anterior e os itens levados.
+
+\begin{lstlisting}[caption={Escolha dos itens levados na mochila.}, label={lst:escolha}]
+    for (int i = n; i >= 1; i--) {
+        x[i - 1] = (dp[i][W][V] == dp[i - 1][W][V]) ? 0 : 1;
+        if (x[i - 1] == 1) {
+            W = W - itens[i - 1].peso;
+            V = V - itens[i - 1].volume;
+        }
+    }
+\end{lstlisting}
+
+\subsection{Controle de Memória}
+
+O problema é que a memória pode estourar sem um máximo de capacidades, porque o \codigo{calloc} nunca devolve \codigo{NULL} e o sistema operacional encerra o programa (\codigo{Morto} na terminal). Para resolver isso, o código calcula o tamanho em MB antes de montar os objetos na \codigo{dp} e cancela se passar de $1024.0$ MB, como mostra a Listagem~\ref{lst:memoria}.
+
+\begin{lstlisting}[caption={Verificação de memória antes da alocação.}, label={lst:memoria}]
+    double mb = (double) (n + 1) * (W + 1) * (V + 1) * sizeof(int) / (1024.0 * 1024.0);
+    if (mb > 1024.0) {
+        printf("\n\nMemoria insuficiente: a tabela pediria %.1f MB."
+               "Reduza n, W ou V.\n\n", mb);
+        exit(1);
+    }
+\end{lstlisting}
+
+\section{Complexidade do Algoritmo}
 
