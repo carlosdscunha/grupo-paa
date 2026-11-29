@@ -42,20 +42,9 @@ int ***mochila_multidimensional(Objeto itens[], int n, int W, int V) {
         Objeto it = itens[i - 1];
         for (int w = 0; w <= W; w++)
             for (int v = 0; v <= V; v++) {
-                // $$dp[3][4][2] = \max(3000,\ 2000 + 1500) = 3500$$
-                if (w - it.peso >= 0 && v - it.volume >= 0) {
-                    if (i == n && w == W && v == V) {
-                        printf("\n\ndp[%d][%d][%d] = max{ %d, %d + %d } = %d\n\n",
-                        i-1,
-                        w,
-                        v,
-                        dp[i - 1][w][v],
-                        dp[i - 1][w - it.peso][v - it.volume],
-                        it.valor,
-                        max(dp[i - 1][w][v], dp[i - 1][w - it.peso][v - it.volume] + it.valor));
-                    }
+                if (w - it.peso >= 0 && v - it.volume >= 0)
                     dp[i][w][v] = max(dp[i - 1][w][v], dp[i - 1][w - it.peso][v - it.volume] + it.valor);
-                } else
+                else
                     dp[i][w][v] = dp[i - 1][w][v];
             }
     }

@@ -1,36 +1,155 @@
 Informe números inteiros:
     Quantidade de itens n:     Máximo de peso W =      Máximo de volume V =  
 Informe os dados dos itens:
-  Nome do item: :     Valor: R$      Peso:      Volume:  
-  Nome do item: :     Valor: R$      Peso:      Volume:  
-  Nome do item: :     Valor: R$      Peso:      Volume:  
-  Nome do item: :     Valor: R$      Peso:      Volume:  
-  Nome do item: :     Valor: R$      Peso:      Volume:  
-  Nome do item: :     Valor: R$      Peso:      Volume:  
-  Nome do item: :     Valor: R$      Peso:      Volume:  
-  Nome do item: :     Valor: R$      Peso:      Volume:  
-  Nome do item: :     Valor: R$      Peso:      Volume:  
-  Nome do item: :     Valor: R$      Peso:      Volume:  
-  Nome do item: :     Valor: R$      Peso:      Volume:  
-  Nome do item: :     Valor: R$      Peso:      Volume:  
-  Nome do item: :     Valor: R$      Peso:      Volume:  
-  Nome do item: :     Valor: R$      Peso:      Volume:  
-  Nome do item: :     Valor: R$      Peso:      Volume:  
-  Nome do item: :     Valor: R$      Peso:      Volume:  
-  Nome do item: :     Valor: R$      Peso:      Volume:  
-  Nome do item: :     Valor: R$      Peso:      Volume:  
-  Nome do item: :     Valor: R$      Peso:      Volume:  
-  Nome do item: :     Valor: R$      Peso:      Volume:  
-  Nome do item: :     Valor: R$      Peso:      Volume:  
-  Nome do item: :     Valor: R$      Peso:      Volume:  
-  Nome do item: :     Valor: R$      Peso:      Volume:  
-  Nome do item: :     Valor: R$      Peso:      Volume:  
-  Nome do item: :     Valor: R$      Peso:      Volume:  
-  Nome do item: :     Valor: R$      Peso:      Volume:  
-  Nome do item: :     Valor: R$      Peso:      Volume:  
-  Nome do item: :     Valor: R$      Peso:      Volume:  
-  Nome do item: :     Valor: R$      Peso:      Volume:  
-  Nome do item: :     Valor: R$      Peso:      Volume:  
+1  Nome do item:     Valor: R$      Peso:      Volume:  
+2  Nome do item:     Valor: R$      Peso:      Volume:  
+3  Nome do item:     Valor: R$      Peso:      Volume:  
+4  Nome do item:     Valor: R$      Peso:      Volume:  
+5  Nome do item:     Valor: R$      Peso:      Volume:  
+...
+26  Nome do item:     Valor: R$      Peso:      Volume:  
+27  Nome do item:     Valor: R$      Peso:      Volume:  
+28  Nome do item:     Valor: R$      Peso:      Volume:  
+29  Nome do item:     Valor: R$      Peso:      Volume:  
+30  Nome do item:     Valor: R$      Peso:      Volume:  
 
-Z = 6678
-Levou: Smartphone Padrao, Fone Bluetooth Padrao, HD Externo 1TB Padrao, Pendrive 64GB Padrao, Leitor Digital Kindle Padrao, Camera Compacta Padrao, 
+1 Smartphone Padrao   (valores em R$)
+           v=0     v=1     v=2     v=3     v=4     ...   v=995   v=996   v=997   v=998   v=999  v=1000
+w=0          0       0       0       0       0     ...       0       0       0       0       0       0
+w=1          0       0       0       0       0     ...       0       0       0       0       0       0
+w=2          0       0       0       0       0     ...       0       0       0       0       0       0
+w=3          0       0       0       0       0     ...       0       0       0       0       0       0
+w=4          0       0       0       0       0     ...       0       0       0       0       0       0
+...        ...     ...     ...     ...     ...     ...     ...     ...     ...     ...     ...     ...
+w=995        0       0       0       0       0     ...    2764    2764    2764    2764    2764    2764
+w=996        0       0       0       0       0     ...    2764    2764    2764    2764    2764    2764
+w=997        0       0       0       0       0     ...    2764    2764    2764    2764    2764    2764
+w=998        0       0       0       0       0     ...    2764    2764    2764    2764    2764    2764
+w=999        0       0       0       0       0     ...    2764    2764    2764    2764    2764    2764
+w=1000       0       0       0       0       0     ...    2764    2764    2764    2764    2764    2764
+
+2 Notebook Padrao   (valores em R$)
+           v=0     v=1     v=2     v=3     v=4     ...   v=995   v=996   v=997   v=998   v=999  v=1000
+w=0          0       0       0       0       0     ...       0       0       0       0       0       0
+w=1          0       0       0       0       0     ...       0       0       0       0       0       0
+w=2          0       0       0       0       0     ...       0       0       0       0       0       0
+w=3          0       0       0       0       0     ...       0       0       0       0       0       0
+w=4          0       0       0       0       0     ...       0       0       0       0       0       0
+...        ...     ...     ...     ...     ...     ...     ...     ...     ...     ...     ...     ...
+w=995        0       0       0       0       0     ...    2764    2764    2764    2764    2764    2764
+w=996        0       0       0       0       0     ...    2764    2764    2764    2764    2764    2764
+w=997        0       0       0       0       0     ...    2764    2764    2764    2764    2764    2764
+w=998        0       0       0       0       0     ...    2764    2764    2764    2764    2764    2764
+w=999        0       0       0       0       0     ...    2764    2764    2764    2764    2764    2764
+w=1000       0       0       0       0       0     ...    2764    2764    2764    2764    2764    2764
+
+3 Carregador USB C Padrao   (valores em R$)
+           v=0     v=1     v=2     v=3     v=4     ...   v=995   v=996   v=997   v=998   v=999  v=1000
+w=0          0       0       0       0       0     ...       0       0       0       0       0       0
+w=1          0       0       0       0       0     ...       0       0       0       0       0       0
+w=2          0       0       0       0       0     ...       0       0       0       0       0       0
+w=3          0       0       0       0       0     ...       0       0       0       0       0       0
+w=4          0       0       0       0       0     ...       0       0       0       0       0       0
+...        ...     ...     ...     ...     ...     ...     ...     ...     ...     ...     ...     ...
+w=995        0       0       0       0       0     ...    2909    2909    2909    2909    2909    2909
+w=996        0       0       0       0       0     ...    2909    2909    2909    2909    2909    2909
+w=997        0       0       0       0       0     ...    2909    2909    2909    2909    2909    2909
+w=998        0       0       0       0       0     ...    2909    2909    2909    2909    2909    2909
+w=999        0       0       0       0       0     ...    2909    2909    2909    2909    2909    2909
+w=1000       0       0       0       0       0     ...    2909    2909    2909    2909    2909    2909
+
+4 Cabo HDMI Padrao   (valores em R$)
+           v=0     v=1     v=2     v=3     v=4     ...   v=995   v=996   v=997   v=998   v=999  v=1000
+w=0          0       0       0       0       0     ...       0       0       0       0       0       0
+w=1          0       0       0       0       0     ...       0       0       0       0       0       0
+w=2          0       0       0       0       0     ...       0       0       0       0       0       0
+w=3          0       0       0       0       0     ...       0       0       0       0       0       0
+w=4          0       0       0       0       0     ...       0       0       0       0       0       0
+...        ...     ...     ...     ...     ...     ...     ...     ...     ...     ...     ...     ...
+w=995        0       0       0       0       0     ...    2948    2948    2948    2948    2948    2948
+w=996        0       0       0       0       0     ...    2948    2948    2948    2948    2948    2948
+w=997        0       0       0       0       0     ...    2948    2948    2948    2948    2948    2948
+w=998        0       0       0       0       0     ...    2948    2948    2948    2948    2948    2948
+w=999        0       0       0       0       0     ...    2948    2948    2948    2948    2948    2948
+w=1000       0       0       0       0       0     ...    2948    2948    2948    2948    2948    2948
+
+5 Power Bank 10000mAh Padrao   (valores em R$)
+           v=0     v=1     v=2     v=3     v=4     ...   v=995   v=996   v=997   v=998   v=999  v=1000
+w=0          0       0       0       0       0     ...       0       0       0       0       0       0
+w=1          0       0       0       0       0     ...       0       0       0       0       0       0
+w=2          0       0       0       0       0     ...       0       0       0       0       0       0
+w=3          0       0       0       0       0     ...       0       0       0       0       0       0
+w=4          0       0       0       0       0     ...       0       0       0       0       0       0
+...        ...     ...     ...     ...     ...     ...     ...     ...     ...     ...     ...     ...
+w=995        0       0       0       0       0     ...    3103    3103    3103    3103    3103    3103
+w=996        0       0       0       0       0     ...    3103    3103    3103    3103    3103    3103
+w=997        0       0       0       0       0     ...    3103    3103    3103    3103    3103    3103
+w=998        0       0       0       0       0     ...    3103    3103    3103    3103    3103    3103
+w=999        0       0       0       0       0     ...    3103    3103    3103    3103    3103    3103
+w=1000       0       0       0       0       0     ...    3103    3103    3103    3103    3103    3103
+
+...
+
+27 Cabo HDMI Compacto   (valores em R$)
+           v=0     v=1     v=2     v=3     v=4     ...   v=995   v=996   v=997   v=998   v=999  v=1000
+w=0          0       0       0       0       0     ...       0       0       0       0       0       0
+w=1          0       0       0       0       0     ...       0       0       0       0       0       0
+w=2          0       0       0       0       0     ...       0       0       0       0       0       0
+w=3          0       0       0       0       0     ...       0       0       0       0       0       0
+w=4          0       0       0       0       0     ...       0       0       0       0       0       0
+...        ...     ...     ...     ...     ...     ...     ...     ...     ...     ...     ...     ...
+w=995        0       0       0       0       0     ...    9239    9239    9239    9239    9239    9239
+w=996        0       0       0       0       0     ...    9239    9239    9239    9239    9239    9239
+w=997        0       0       0       0       0     ...    9239    9239    9239    9239    9239    9239
+w=998        0       0       0       0       0     ...    9239    9239    9239    9239    9239    9239
+w=999        0       0       0       0       0     ...    9239    9239    9239    9239    9239    9239
+w=1000       0       0       0       0       0     ...    9239    9239    9239    9239    9239    9239
+
+28 Power Bank 10000mAh Compacto   (valores em R$)
+           v=0     v=1     v=2     v=3     v=4     ...   v=995   v=996   v=997   v=998   v=999  v=1000
+w=0          0       0       0       0       0     ...       0       0       0       0       0       0
+w=1          0       0       0       0       0     ...       0       0       0       0       0       0
+w=2          0       0       0       0       0     ...       0       0       0       0       0       0
+w=3          0       0       0       0       0     ...       0       0       0       0       0       0
+w=4          0       0       0       0       0     ...       0       0       0       0       0       0
+...        ...     ...     ...     ...     ...     ...     ...     ...     ...     ...     ...     ...
+w=995        0       0       0       0       0     ...    9239    9239    9239    9239    9239    9239
+w=996        0       0       0       0       0     ...    9239    9239    9239    9239    9239    9239
+w=997        0       0       0       0       0     ...    9239    9239    9239    9239    9239    9239
+w=998        0       0       0       0       0     ...    9239    9239    9239    9239    9239    9239
+w=999        0       0       0       0       0     ...    9239    9239    9239    9239    9239    9239
+w=1000       0       0       0       0       0     ...    9239    9239    9239    9239    9239    9239
+
+29 Fone Bluetooth Compacto   (valores em R$)
+           v=0     v=1     v=2     v=3     v=4     ...   v=995   v=996   v=997   v=998   v=999  v=1000
+w=0          0       0       0       0       0     ...       0       0       0       0       0       0
+w=1          0       0       0       0       0     ...       0       0       0       0       0       0
+w=2          0       0       0       0       0     ...       0       0       0       0       0       0
+w=3          0       0       0       0       0     ...       0       0       0       0       0       0
+w=4          0       0       0       0       0     ...       0       0       0       0       0       0
+...        ...     ...     ...     ...     ...     ...     ...     ...     ...     ...     ...     ...
+w=995        0       0       0       0       0     ...    9286    9286    9286    9286    9286    9286
+w=996        0       0       0       0       0     ...    9286    9286    9286    9286    9286    9286
+w=997        0       0       0       0       0     ...    9286    9286    9286    9286    9286    9286
+w=998        0       0       0       0       0     ...    9286    9286    9286    9286    9286    9286
+w=999        0       0       0       0       0     ...    9434    9434    9434    9434    9434    9434
+w=1000       0       0       0       0       0     ...    9434    9434    9434    9434    9434    9434
+
+30 Mouse Sem Fio Compacto   (valores em R$)
+           v=0     v=1     v=2     v=3     v=4     ...   v=995   v=996   v=997   v=998   v=999  v=1000
+w=0          0       0       0       0       0     ...       0       0       0       0       0       0
+w=1          0       0       0       0       0     ...       0       0       0       0       0       0
+w=2          0       0       0       0       0     ...       0       0       0       0       0       0
+w=3          0       0       0       0       0     ...       0       0       0       0       0       0
+w=4          0       0       0       0       0     ...       0       0       0       0       0       0
+...        ...     ...     ...     ...     ...     ...     ...     ...     ...     ...     ...     ...
+w=995        0       0       0       0       0     ...    9286    9286    9286    9286    9286    9286
+w=996        0       0       0       0       0     ...    9286    9286    9286    9286    9286    9286
+w=997        0       0       0       0       0     ...    9286    9286    9286    9286    9286    9286
+w=998        0       0       0       0       0     ...    9286    9286    9286    9286    9286    9286
+w=999        0       0       0       0       0     ...    9434    9434    9434    9434    9434    9434
+w=1000       0       0       0       0       0     ...    9434    9434    9434    9434    9434    9434
+
+Z = 9434
+Xi = (1, 0, 0, 0, 0, ..., 0, 0, 1, 0)
+Levou: Smartphone Padrao,Fone Bluetooth Padrao,HD Externo 1TB Padrao,Camera Compacta Padrao,Smartphone Compacto,Fone Bluetooth Compacto,

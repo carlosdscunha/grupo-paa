@@ -11,7 +11,7 @@ $$dp[i][w][v] = \text{o melhor valor possível utilizando os } i \text{ primeiro
 Onde $i$ é o item, $w$ é o peso disponível e $v$ é o volume disponível, seguindo a notação do modelo do Capítulo~\ref{chap:introducao} para
 $$M = 2\text{, onde } N \to n\text{, } P_i \to \text{valor, } A_{i1} \to \text{peso, } A_{i2} \to \text{volume, } B_1 \to W \text{ e } B_2 \to V.$$
 
-\textbf{Obs.:} As duas variáveis têm o mesmo texto, como $(W \neq w)$ e $(V \neq v)$, onde maiúsculo são as capacidades da mochila e minúsculo são o peso e o volume disponíveis na célula.
+\textbf{Obs.:} As duas variáveis têm a mesma letra, mas $(W \neq w)$ e $(V \neq v)$, onde as maiúsculas são as capacidades da mochila e as minúsculas são o peso e o volume disponíveis na célula.
 
 \begin{lstlisting}[caption={Estrutura do objeto.}, label={lst:objeto}]
 typedef struct {
@@ -22,57 +22,81 @@ typedef struct {
 
 \section{Demonstração Visual de um Exemplo}
 
-A tabela é 3D, com três dimensões. Cada dimensão funciona como o corte de uma camada de objeto como $n$, para facilitar a visualização das células entre a linha de $w$ e a coluna de $v$, exibindo o valor de cada célula.
-Foram utilizados $3$ itens e o máximo de capacidades com os mesmos valores da tabela 2D de \citeonline[cap. 9]{bhargava2017}, como exemplo da tabela de um objeto na última linha, mostrado na Tabela~\ref{tab:tabela_wv}:
+A tabela é 3D, com três dimensões. A primeira dimensão funciona como o corte de uma camada de objeto $i$ (indo até $n$), para facilitar a visualização das células entre a linha de $w$ e a coluna de $v$, exibindo o valor de cada célula.
+Foram utilizados $3$ itens e o máximo de capacidades com os mesmos valores e pesos de \citeonline[cap. 9]{bhargava2017} (onde ele não tem volume), como exemplo da tabela do último objeto ($i = 3$), onde as setas têm início na camada anterior, mostrado na Tabela~\ref{tab:tabela_wv}:
 
 \begin{table}[H]
     \centering
-    \begin{tabular}{c}
-
-        $\mathbf{dp[3][4][3] = \textbf{max\{}3000, 2000 + 1500\textbf{\}} = 3500}$ \\[6pt]
+    $\mathbf{dp = \max\{\textcolor{blue!80!black}{3000},\ \textcolor{green!60!black}{2000} + \textcolor{orange!60!black}{1500}\} = 3500}$ \\[10pt]
+    \begin{tabular}{cc}
+        \textbf{Camada $i = 2$ (NOTEBOOK)} & \textbf{Camada $i = 3$ (VIOLÃO)} \\[6pt]
         $
-            \begin{NiceArray}{w{c}{1.3cm}|*{4}{w{c}{1.3cm}}}[cell-space-limits=10pt]
+            \begin{NiceArray}{w{c}{0.9cm}|*{4}{w{c}{0.9cm}}}[name=tab2, cell-space-limits=8pt]
                 \CodeBefore
-                % (e-acima) -- (e-abaixo) -- (d-abaixo) -- (d-acima)
                 \tikz \fill[green!15] (1-|1) -- (last-|1) -- (last-|2) -- (2-|2) -- cycle;
-                % (e-acima) -- (d-acima) -- (d-abaixo) -- (e-abaixo)
+                \tikz \fill[blue!15] (1-|1) -- (1-|last) -- (2-|last) -- (2-|2) -- cycle;
+                \tikz \fill[black!15] (2-|2) -- (2-|last) -- (last-|last) -- (last-|2) -- cycle;
+                \cellcolor{blue!25}{6-5}
+                \cellcolor{green!25}{5-4}
+                \Body
+                \rule[-4pt]{0pt}{18pt} \diagbox{\raisebox{4pt}{\hspace{5pt}$w$}}{\raisebox{-12pt}{$v$\hspace{5pt}}} & \mathbf{0} & \mathbf{1} & \mathbf{2}    & \mathbf{3}    \\
+                \hline
+                \mathbf{0}                                                                                          & 0          & 0          & 0             & 0             \\
+                \hline
+                \mathbf{1}                                                                                          & 0          & 0          & 0             & 0             \\
+                \hline
+                \mathbf{2}                                                                                          & 0          & 0          & 0             & 0             \\
+                \hline
+                \mathbf{3}                                                                                          & 0          & 2000       & \mathbf{2000} & 2000          \\
+                \hline
+                \mathbf{4}                                                                                          & 0          & 3000       & 3000          & \mathbf{3000}
+            \end{NiceArray}
+        $
+                                           &
+        \hspace{1.2cm}
+        $
+            \begin{NiceArray}{w{c}{0.9cm}|*{4}{w{c}{0.9cm}}}[name=tab3, cell-space-limits=8pt]
+                \CodeBefore
+                \tikz \fill[green!15] (1-|1) -- (last-|1) -- (last-|2) -- (2-|2) -- cycle;
                 \tikz \fill[blue!15] (1-|1) -- (1-|last) -- (2-|last) -- (2-|2) -- cycle;
                 \tikz \fill[black!15] (2-|2) -- (2-|last) -- (last-|last) -- (last-|2) -- cycle;
                 \cellcolor{red!30}{6-5}
                 \Body
-                \rule[-5pt]{0pt}{20pt} \diagbox{\raisebox{5pt}{\hspace{8pt}\text{\large $w$}}}{\raisebox{-15pt}{\text{\large $v$}\hspace{8pt}}} & \mathbf{0} & \mathbf{1} & \mathbf{2} & \mathbf{3}    \\
+                \rule[-4pt]{0pt}{18pt} \diagbox{\raisebox{4pt}{\hspace{5pt}$w$}}{\raisebox{-12pt}{$v$\hspace{5pt}}} & \mathbf{0} & \mathbf{1} & \mathbf{2} & \mathbf{3}    \\
                 \hline
-                \mathbf{0}                                                                                                                      & 0          & 0          & 0          & 0             \\
+                \mathbf{0}                                                                                          & 0          & 0          & 0          & 0             \\
                 \hline
-                \mathbf{1}                                                                                                                      & 0          & 1500       & 1500       & 1500          \\
+                \mathbf{1}                                                                                          & 0          & 1500       & 1500       & 1500          \\
                 \hline
-                \mathbf{2}                                                                                                                      & 0          & 1500       & 1500       & 1500          \\
+                \mathbf{2}                                                                                          & 0          & 1500       & 1500       & 1500          \\
                 \hline
-                \mathbf{3}                                                                                                                      & 0          & 2000       & 2000       & 2000          \\
+                \mathbf{3}                                                                                          & 0          & 2000       & 2000       & 2000          \\
                 \hline
-                \mathbf{4}                                                                                                                      & 0          & 3000       & 3500       & \mathbf{3500}
-                \CodeAfter
-                \begin{tikzpicture}[->, >=stealth, thick]
-                    \draw[blue!80!black, shorten <= 5pt, shorten >= 7pt] (6-4) to[bend right=35] (6-5);
-                    \draw[green!60!black, shorten <= 15pt, shorten >= 7pt] (4-5) to[bend left=35] (6-5);
-                \end{tikzpicture}
+                \mathbf{4}                                                                                          & 0          & 3000       & 3500       & \mathbf{3500}
             \end{NiceArray}
         $
     \end{tabular}
-    \caption{Exemplo de um objeto na última linha.}
+
+    \begin{tikzpicture}[remember picture, overlay, ->, >=stealth, thick]
+        \draw[blue!80!black, shorten <= 8pt, shorten >= 8pt] (tab2-6-5) to[bend right=15] (tab3-6-5);
+        \draw[green!60!black, shorten <= 8pt, shorten >= 8pt] (tab2-5-4) to[bend left=22] node[midway, above, font=\footnotesize\bfseries] {\textcolor{orange!80!black}{+ 1500}} (tab3-6-5);
+    \end{tikzpicture}
+
+    \vspace{12pt}
+    \caption{Exemplo do cálculo na última camada ($i = 3$) a partir da camada anterior ($i = 2$).}
     \label{tab:tabela_wv}
 \end{table}
 
 \section{Implementação}
 
-O algoritmo da Mochila Multidimensional foi adaptado da clássica Mochila $0-1$.
-A linguagem escolhida é \codigo{C}, sem bibliotecas, e é pura.
-A clássica tem duas dimensões e a multidimensional faz o gerenciamento de mais dimensões. Seguindo como funciona a implementação:
+O algoritmo da Mochila Multidimensional foi adaptado da clássica Mochila 0-1.
+A linguagem escolhida é C, utilizando a biblioteca padrão.
+A clássica controla só uma restrição (o peso), e a multidimensional controla mais de uma (aqui, peso e volume). Seguindo como funciona a implementação:
 
 \subsection{Programação Dinâmica}
-Foi utilizada a tabela 3D de programação dinâmica com matrizes \codigo{W} por \codigo{V}, implementando três laços de capacidades como \codigo{dp[n][W][V]}. Para criar o ponteiro de matriz na função \codigo{gera\_dp()}, foi feita a alocação das matrizes de inteiros por três funções \codigo{calloc}, de \codigo{n+1} até \codigo{V+1}, na Listagem~\ref{lst:pd}.
+Foi utilizada a tabela 3D de programação dinâmica com matrizes \codigo{W} por \codigo{V}, na estrutura \codigo{dp[n][W][V]}. Para criar o ponteiro de matriz na função \codigo{gera\_dp()}, foi feita a alocação das matrizes de inteiros por dois laços aninhados e três funções \codigo{calloc}, de \codigo{n+1} até \codigo{V+1}, na Listagem~\ref{lst:dp}.
 
-\begin{lstlisting}[caption={Função da programação dinâmica para alocação das matrizes.}, label={lst:pd}]
+\begin{lstlisting}[caption={Função da programação dinâmica para alocação das matrizes.}, label={lst:dp}]
 int ***gera_dp(int n, int W, int V) {
     int ***novo_dp = (int ***) calloc(n + 1, sizeof(int **));
     for (int i = 0; i <= n; i++) {
@@ -86,3 +110,36 @@ int ***gera_dp(int n, int W, int V) {
 \end{lstlisting}
 
 \subsection{Mochila Multidimensional}
+
+Foi implementada uma função \codigo{mochila\_multidimensional} com retorno ponteiro para a \codigo{main} e para imprimir as tabelas, na Listagem~\ref{lst:mochila}.
+Ela recebe como parâmentos os objetos \codigo{itens}, $n$ é a quantidade de itens e as variáveis de capacidades (\codigo{W} e \codigo{V})  para gerar \codigo{dp} e para os laços.
+Foram os três laços aninhados para as capacidades disponíveis, e nas matrizes do \codigo{dp} preenchemos itens calculado a tabela de forma  \textit{bottom-up} e verificar valores o item \codigo{i}, cabe em \codigo{w} e em \codigo{v}, como segue abaixo:
+\begin{itemize}
+    \item \textbf{Perguntar se cabe:} para verificar os valores negativos ou positivos, $w - \text{peso}_i$ e $v - \text{volume}_i$ para cabe ou não;
+    \item \textbf{Se não cabe:} copia o valor da camada anterior $dp[i-1][w][v]$;
+    \item \textbf{Se cabe:} compara $\max\{\text{não levar}, \text{levar}\}$.
+\end{itemize}
+
+os laços terminam foram preenchemos e retornam ponteiro de \codigo{dp}.
+
+\begin{lstlisting}[caption={Função da Mochila Multidimensional em ponteiro.}, label={lst:mochila}]
+int ***mochila_multidimensional(Objeto itens[], int n, int W, int V) {
+    int ***dp = gera_dp(n, W, V);
+    for (int i = 1; i <= n; i++) {
+        Objeto it = itens[i - 1];
+        for (int w = 0; w <= W; w++)
+            for (int v = 0; v <= V; v++) {
+                if (w - it.peso >= 0 && v - it.volume >= 0)
+                    dp[i][w][v] = max(
+                        dp[i - 1][w][v],
+                        dp[i - 1][w - it.peso][v - it.volume] + it.valor
+                    );
+                else
+                    dp[i][w][v] = dp[i - 1][w][v];
+            }
+    }
+    return dp;
+}
+\end{lstlisting}
+
+
