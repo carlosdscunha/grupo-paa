@@ -216,17 +216,20 @@
 % \listatabelas
 % \listoftables*
 %% ========================================================================
-
-%% ========================================================================
-%% inserir lista de abreviaturas e siglas
-%% ------------------------------------------------------------------------
-% \listasiglas{abreviaturas}
-%% ========================================================================
-\lstlistoflistings
-%% ========================================================================
-%% inserir o sumario
-%% ------------------------------------------------------------------------
-\sumario
+\makeatletter
+\begingroup
+\thispagestyle{empty}\pagestyle{empty}
+{\centering\ABNTEXchapterfont\ABNTEXchapterfontsize\lstlistlistingname\par}
+\vspace{\onelineskip}
+\@starttoc{lol}
+\vspace{2\onelineskip}
+{\centering\ABNTEXchapterfont\ABNTEXchapterfontsize\contentsname\par}
+\pdfbookmark[0]{\contentsname}{toc}
+\vspace{\onelineskip}
+\@starttoc{toc}
+\endgroup
+\makeatother
+\cleardoublepage
 %% ========================================================================
 
 %% ========================================================================

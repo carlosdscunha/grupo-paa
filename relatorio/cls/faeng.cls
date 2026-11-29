@@ -279,21 +279,21 @@
   \ifthenelse{\not\equal{\arquivofichacatalografica}{}}
   {
     \imprimirfolhaderosto*{}
-    \begin{fichacatalografica}
-      \includepdf[pages={1}]{\arquivofichacatalografica}
-    \end{fichacatalografica}
+    % \begin{fichacatalografica}
+    %   \includepdf[pages={1}]{\arquivofichacatalografica}
+    % \end{fichacatalografica}
   }
   {
     \imprimirfolhaderosto{}
   }
 
   %% Folha de aprovação
-  \ifthenelse{\not\equal{\arquivofolhaaprovacao}{}}
-  {
-    \begin{folhadeaprovacao}
-      \includepdf[pages={1}]{\arquivofolhaaprovacao}
-    \end{folhadeaprovacao}
-  }
+  % \ifthenelse{\not\equal{\arquivofolhaaprovacao}{}}
+  % {
+  %   \begin{folhadeaprovacao}
+  %     \includepdf[pages={1}]{\arquivofolhaaprovacao}
+  %   \end{folhadeaprovacao}
+  % }
   {
   }
 }

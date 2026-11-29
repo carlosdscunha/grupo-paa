@@ -6,7 +6,12 @@
 Este trabalho é para escolher automaticamente os objetos com o melhor valor possível, respeitando os máximos de capacidade de peso e de volume que cabem na mochila, implementando a estrutura do objeto na Listagem~\ref{lst:objeto}.
 
 Foi escolhida a tabela com as variáveis de índice:
-$$dp[i][w][v] = \text{o melhor valor possível utilizando os } i \text{ primeiros itens, com } w \text{ de peso e } v \text{ de volume.}$$
+$$
+    \begin{aligned}
+        dp[i][w][v] =\  & \text{o melhor valor possível utilizando os } i \text{ primeiros itens,} \\
+                        & \text{com } w \text{ de peso e } v \text{ de volume.}
+    \end{aligned}
+$$
 
 Onde $i$ é o item, $w$ é o peso disponível e $v$ é o volume disponível, seguindo a notação do modelo do Capítulo~\ref{chap:introducao} para
 $$M = 2\text{, onde } N \to n\text{, } P_i \to \text{valor, } A_{i1} \to \text{peso, } A_{i2} \to \text{volume, } B_1 \to W \text{ e } B_2 \to V.$$

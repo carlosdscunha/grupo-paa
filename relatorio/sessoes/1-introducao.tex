@@ -1,4 +1,86 @@
 \chapter{Introdução}
 \label{chap:introducao}
 
-Explicação do problema
+O Problema da Mochila Multidimensional – também conhecido pela sigla MKP,
+do inglês Multidimensional Knapsack Problem – consiste em escolher quais itens levar
+para somar o maior lucro possível sem ultrapassar vários limites ao mesmo tempo.
+
+A idéia vem do problema clássico da mochila, onde argumenta que diante de
+um conjunto de objetos, cada com seu valor e peso, e uma mochila que aguenta
+apenas uma carga máxima. O desafio é escolher o que levar para somar o maior valor
+possível sem rasgar a mochila, mas pegar sempre o item mais caro primeiro nem
+sempre funciona, porque um objeto muito valioso pode ocupar espaço demais e
+impedir a entrada de outros dois que, juntos, valeriam mais.
+
+No caso multidimensional, o limite deixa de ser apenas o peso e passa a
+envolver várias restrições simultâneas. Dessa forma, no conjunto de objetos cada um
+gera um retorno específico e consome uma parcela de cada recurso disponível. Para
+que um item entre na seleção final, precisa haver folga suficiente em todas as
+restrições ao mesmo tempo; se estourar apenas uma delas, a escolha já se torna
+inválida.
+
+Diante dos princípios da MKP a representação matemática fica da seguinte
+forma, na Tabela~\ref{tab:modelo}:
+
+\begin{table}[H]
+    \centering
+    \caption{Notação Matemática do Modelo.}
+    \label{tab:modelo}
+    \begin{tabular}{l l p{7cm}}
+        \hline
+        \textbf{Equação}       &                                                       & \textbf{Descrição}                                  \\
+        \hline                                                                                                                               \\
+
+        $\displaystyle N$      & (\refstepcounter{equation}\theequation)\label{eq:N}   & Quantidade de objetos                               \\
+        \\
+        $\displaystyle M$      & (\refstepcounter{equation}\theequation)\label{eq:M}   & Quantidade de restrições                            \\
+        \\
+        $\displaystyle P_i$    & (\refstepcounter{equation}\theequation)\label{eq:pi}  & Valor do objeto                                     \\
+        \\
+        $\displaystyle A_{ij}$ & (\refstepcounter{equation}\theequation)\label{eq:aij} & Quantidade do recurso $j$ consumida pelo objeto $i$ \\
+        \\
+        $\displaystyle B_j$    & (\refstepcounter{equation}\theequation)\label{eq:bj}  & Capacidade máxima do recurso $j$                    \\
+        \\
+        $\displaystyle X_i$    & (\refstepcounter{equation}\theequation)\label{eq:xi}  & Indica se o objeto foi escolhido                    \\
+        \\
+        \hline
+        \multicolumn{3}{c}{Fonte: \cite{laabadi2018} }                                                                                       \\
+    \end{tabular}
+\end{table}
+
+Sendo $X_i = 0$ (objeto não escolhido) e $X_i = 1$ (objeto escolhido).
+
+Fórmula para conseguir o maior valor possível
+$$\displaystyle \text{Maximizar}\,Z = \sum_{i=1}^{n} p_i x_i$$
+
+Expressão que representa as restrições
+$$\displaystyle \sum_{i=1}^{n} a_{ij} x_i \leq b_j$$
+
+\subsection*{Diferença entre mochila tradicional e multidimensional}
+Portanto, a diferença entre a mochila tradicional e a multidimensional, é que a primeira tem apenas uma restrição (como peso ou espaço) e cada item tem um único peso.
+Já a segunda tem $M$ restrições simultâneas e cada item gasta uma quantidade de cada recurso, também não se trata de ter várias mochilas, mas de uma única escolha que precisa respeitar vários limites de uma só vez.
+Por isso, o custo computacional sobe rápido: enquanto o caso simples é mais tratável para capacidades moderadas, várias dimensões aumentam bastante o número de combinações e exigem mais memória e tempo.
+
+\subsection*{Aplicações reais}
+
+Como exemplos de aplicações reais da mochila multidimensional que demonstram sua eficiência, temos:
+\begin{itemize}
+    \item função de servidores e nuvem que escolhem quais serviços rodar respeitando limites de memória RAM, CPU, disco e rede;
+    \item seleção de projetos que escolhem projetos com maior retorno dentro do orçamento, horas da equipe e limite de risco.
+\end{itemize}
+
+\subsection*{Programação Dinâmica}
+
+A Programação Dinâmica resolve problemas grandes dividindo-os em subproblemas menores, calculando cada um uma única vez e guardando os resultados em uma tabela para evitar repetições.
+
+O método funciona porque o problema tem uma boa subestrutura (a melhor escolha geral usa as melhores escolhas menores) e subproblemas sobrepostos (os mesmos estados de capacidade aparecem várias vezes).
+
+Seguindo a notação do modelo, onde i representa o objeto $\left(1  \cdots  N\right)$, $j$ representa o recurso $\left(1  \cdots  M\right)$, $P_i$ é o valor do objeto, $ A_{ij}$ é o consumo do recurso $j$ pelo objeto $i$ e $B_j$ é a capacidade máxima de cada recurso, o estado da tabela acompanha o objeto atual $i$ e as capacidades disponíveis $(r_1\text{, } r_2\text{, } \cdots \text{, } r_m)$ em cada restrição.
+$$
+    \begin{aligned}
+        DP[i][r_1\text{, } r_2\text{, } \cdots \text{, } r_m] = \max(\; & DP[i-1][r_1\text{, } r_2\text{, } \cdots \text{, } r_m]\text{, }       \\
+                                                                        & P_i + DP[i-1][r_1 - A_{i1}\text{, } \cdots \text{, } r_m - A_{im}] \;)
+    \end{aligned}
+$$
+
+A cada passo, é decidido entre não levar o objeto $i$ (mantendo o valor anterior) ou levá-lo, caso exista folga em todas as restrições $(R_j \geq  A_{ij} \text{ para todo } j = 1\text{, } \cdots \text{, } M)$. Preenchendo a tabela de forma \textit{bottom-up}, chega-se à solução. O custo de tempo e memória fica em $O(n \cdot b_1 \cdot b_2 \cdots b_m)$, aumentando conforme crescem os objetos e os limites dos recursos.
