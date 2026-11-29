@@ -3,7 +3,7 @@
 
 \section{Representação do Problema}
 
-Este trabalho é para escolher automaticamente os objetos mais caros, respeitando os máximos de capacidade de peso e de volume que cabem na mochila, implementando a estrutura do objeto na Listagem~\ref{lst:objeto}.
+Este trabalho é para escolher automaticamente os objetos com o melhor valor possível, respeitando os máximos de capacidade de peso e de volume que cabem na mochila, implementando a estrutura do objeto na Listagem~\ref{lst:objeto}.
 
 Foi escolhida a tabela com as variáveis de índice:
 $$dp[i][w][v] = \text{o melhor valor possível utilizando os } i \text{ primeiros itens, com } w \text{ de peso e } v \text{ de volume.}$$
@@ -19,6 +19,7 @@ typedef struct {
     int valor, peso, volume;
 } Objeto;
 \end{lstlisting}
+
 
 \section{Demonstração Visual de um Exemplo}
 
@@ -79,7 +80,7 @@ Foram utilizados $3$ itens e o máximo de capacidades com os mesmos valores e pe
 
     \begin{tikzpicture}[remember picture, overlay, ->, >=stealth, thick]
         \draw[blue!80!black, shorten <= 8pt, shorten >= 8pt] (tab2-6-5) to[bend right=15] (tab3-6-5);
-        \draw[green!60!black, shorten <= 8pt, shorten >= 8pt] (tab2-5-4) to[bend left=22] node[midway, above, font=\footnotesize\bfseries] {\textcolor{orange!80!black}{+ 1500}} (tab3-6-5);
+        \draw[green!60!black, shorten <= 8pt, shorten >= 8pt] (tab2-5-4) to[bend left=22] node[pos=0.25, above, inner sep=1pt, font=\footnotesize\bfseries] {\textcolor{orange!80!black}{+ 1500}} (tab3-6-5);
     \end{tikzpicture}
 
     \vspace{12pt}
@@ -104,7 +105,6 @@ int ***gera_dp(int n, int W, int V) {
         for (int j = 0; j <= W; j++)
             novo_dp[i][j] = (int *) calloc(V + 1, sizeof(int));
     }
-
     return novo_dp;
 }
 \end{lstlisting}
@@ -171,3 +171,48 @@ O problema é que a memória pode estourar sem um máximo de capacidades, porque
 
 \section{Complexidade do Algoritmo}
 
+Para a contagem de complexidade, começa na função \codigo{gera\_dp}, que foi chamada pela função \codigo{mochila\_multidimensional}, soma as contas, e nenhuma outra função entra na mochila, conforme as Listagens~\ref{lst:dp} e~\ref{lst:mochila}.
+A conta começa na \codigo{gera\_dp}, que é apenas $f(n, W)$, porque tem dois laços, entre $n$ e $W$, e o $V+1$ na \codigo{calloc} conta 1, não é como laço. Então entra na função mochila, soma as contas, $f(n, W, V) = \text{gera\_dp} + \text{mochila}$, e sai $\Theta(n \cdot W \cdot V)$, que é limite superior e inferior justos.
+
+E no espaço, as duas funções: a \codigo{gera\_dp} tem $\text{size}(\text{novo\_dp}, i, j)$, que conta 3, porque cada variável conta 1, e os itens e o \codigo{dp} são $n + nW + nWV$, que não muda nada, o $\Theta$ é o mesmo do tempo. O resultado é $\Theta(n \cdot W \cdot V)$, seguindo a contagem nas Equações~\ref{eq:tempo} e~\ref{eq:espaco}.
+
+
+
+\subsection*{Complexidade de Tempo:}
+
+\begin{equation}
+    \begin{aligned}
+        \text{gera\_dp:} \quad f(n, W) & = 1 + 2 + n(2 + 1 + \dots) + 1 \\
+                                       & = 4 + n[3 + 2 + W(3)]          \\
+                                       & = 4 + n(5 + 3W)                \\
+                                       & = 4 + 5n + 3nW
+    \end{aligned}
+    \label{eq:dp}
+\end{equation}
+
+\begin{equation}
+    \begin{aligned}
+        f(n, W, V) & = \text{gera\_dp} + 2 + n(2 + 1 + \dots) + 1                 \\
+                   & = \text{gera\_dp} + 3 + n(3 + 2 + W(2 + \dots))              \\
+                   & = \text{gera\_dp} + 3 + n(5 + W(2 + 2 + V(2 + 1 + 1)))       \\
+                   & = 4 + 5n + 3nW + 3 + n(5 + W(4 + 4V))                        \\
+                   & = 7 + 5n + 3nW + n(5 + 4W + 4WV)                             \\
+                   & = 7 + 10n + 7nW + 4nWV \Rightarrow \Theta(n \cdot W \cdot V)
+    \end{aligned}
+    \label{eq:tempo}
+\end{equation}
+
+O laço do $X_i$ é apenas $n$, e o \codigo{dp} dentro dele conta 1, porque são variáveis.
+
+\subsection*{Complexidade de Espaço:}
+
+\begin{equation}
+    \begin{aligned}
+        e(n, W, V) & = \text{size}(i, w, v, n, W, V, \text{it}) + \text{size}(\text{novo\_dp}, i, j) + \text{size}(\text{itens}) + \text{size}(dp) \\
+                   & = 7 + 3 + n + (n + nW + nWV)                                                                                                  \\
+                   & = 10 + 2n + nW + nWV \Rightarrow \Theta(n \cdot W \cdot V)
+    \end{aligned}
+    \label{eq:espaco}
+\end{equation}
+
+O $W$ e o $V$ são capacidades altas, a tabela pode ser muito pesada e as células guardam muitos valores, mas é muita RAM, mais de 1 TeraByte.
