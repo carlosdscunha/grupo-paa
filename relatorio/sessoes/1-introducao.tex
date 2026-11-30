@@ -26,27 +26,22 @@ forma, na Tabela~\ref{tab:modelo}:
     \centering
     \caption{Notação Matemática do Modelo.}
     \label{tab:modelo}
-    \begin{tabular}{l l p{7cm}}
+    \renewcommand{\arraystretch}{1.2} % Controla o espaçamento vertical (1.0 é o padrão)
+    \begin{tabular}{l l p{8.2cm}}
         \hline
         \textbf{Equação}       &                                                       & \textbf{Descrição}                                  \\
-        \hline                                                                                                                               \\
-
-        $\displaystyle N$      & (\refstepcounter{equation}\theequation)\label{eq:N}   & Quantidade de objetos                               \\
-        \\
-        $\displaystyle M$      & (\refstepcounter{equation}\theequation)\label{eq:M}   & Quantidade de restrições                            \\
-        \\
-        $\displaystyle P_i$    & (\refstepcounter{equation}\theequation)\label{eq:pi}  & Valor do objeto                                     \\
-        \\
-        $\displaystyle A_{ij}$ & (\refstepcounter{equation}\theequation)\label{eq:aij} & Quantidade do recurso $j$ consumida pelo objeto $i$ \\
-        \\
-        $\displaystyle B_j$    & (\refstepcounter{equation}\theequation)\label{eq:bj}  & Capacidade máxima do recurso $j$                    \\
-        \\
-        $\displaystyle X_i$    & (\refstepcounter{equation}\theequation)\label{eq:xi}  & Indica se o objeto foi escolhido                    \\
-        \\
         \hline
-        \multicolumn{3}{c}{Fonte: \cite{laabadi2018} }                                                                                       \\
+        $\displaystyle N$      & (\refstepcounter{equation}\theequation)\label{eq:N}   & Quantidade de objetos                               \\
+        $\displaystyle M$      & (\refstepcounter{equation}\theequation)\label{eq:M}   & Quantidade de restrições                            \\
+        $\displaystyle P_i$    & (\refstepcounter{equation}\theequation)\label{eq:pi}  & Valor do objeto                                     \\
+        $\displaystyle A_{ij}$ & (\refstepcounter{equation}\theequation)\label{eq:aij} & Quantidade do recurso $j$ consumida pelo objeto $i$ \\
+        $\displaystyle B_j$    & (\refstepcounter{equation}\theequation)\label{eq:bj}  & Capacidade máxima do recurso $j$                    \\
+        $\displaystyle X_i$    & (\refstepcounter{equation}\theequation)\label{eq:xi}  & Indica se o objeto foi escolhido                    \\
+        \hline
+        \multicolumn{3}{c}{Fonte: \cite{laabadi2018}}                                                                                        \\
     \end{tabular}
 \end{table}
+
 
 Sendo $X_i = 0$ (objeto não escolhido) e $X_i = 1$ (objeto escolhido).
 

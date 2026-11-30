@@ -18,12 +18,7 @@ $$M = 2\text{, onde } N \to n\text{, } P_i \to \text{valor, } A_{i1} \to \text{p
 
 \textbf{Obs.:} As duas variáveis têm a mesma letra, mas $(W \neq w)$ e $(V \neq v)$, onde as maiúsculas são as capacidades da mochila e as minúsculas são o peso e o volume disponíveis na célula.
 
-\begin{lstlisting}[caption={Estrutura do objeto.}, label={lst:objeto}]
-typedef struct {
-    char nome[40];
-    int valor, peso, volume;
-} Objeto;
-\end{lstlisting}
+\lstinputlisting[caption={Estrutura do objeto.}, label={lst:objeto}, linerange={12-15}]{../implementacao/mochila_multidimensional.c}
 
 
 \section{Demonstração Visual de um Exemplo}
@@ -102,17 +97,7 @@ A clássica controla só uma restrição (o peso), e a multidimensional controla
 \subsection{Programação Dinâmica}
 Foi utilizada a tabela 3D de programação dinâmica com matrizes \codigo{W} por \codigo{V}, na estrutura \codigo{dp[n][W][V]}. Para criar o ponteiro de matriz na função \codigo{gera\_dp()}, foi feita a alocação das matrizes de inteiros por dois laços aninhados e três funções \codigo{calloc}, de \codigo{n+1} até \codigo{V+1}, na Listagem~\ref{lst:dp}.
 
-\begin{lstlisting}[caption={Função da programação dinâmica para alocação das matrizes.}, label={lst:dp}]
-int ***gera_dp(int n, int W, int V) {
-    int ***novo_dp = (int ***) calloc(n + 1, sizeof(int **));
-    for (int i = 0; i <= n; i++) {
-        novo_dp[i] = (int **) calloc(W + 1, sizeof(int *));
-        for (int j = 0; j <= W; j++)
-            novo_dp[i][j] = (int *) calloc(V + 1, sizeof(int));
-    }
-    return novo_dp;
-}
-\end{lstlisting}
+\lstinputlisting[caption={Função da programação dinâmica para alocação das matrizes.}, label={lst:dp}, linerange={18-26}]{../implementacao/mochila_multidimensional.c}
 
 \subsection{Mochila Multidimensional}
 
@@ -123,56 +108,24 @@ Foram três laços aninhados para as capacidades disponíveis, e nas matrizes da
     \item \textbf{Perguntar se cabe:} para verificar os valores negativos ou positivos, $w - \text{peso}_i$ e $v - \text{volume}_i$ para saber se cabe ou não;
     \item \textbf{Se não cabe:} copia o valor da camada anterior $dp[i-1][w][v]$;
     \item \textbf{Se cabe:} compara $\max\{\text{não levar}, \text{levar}\}$.
+          \lstinputlisting[caption={Macro para cálculo de valor máximo.}, label={lst:max},linerange={10-10}]{../implementacao/mochila_multidimensional.c}
 \end{itemize}
 
 Os laços terminam depois de preenchidos, retornam o ponteiro de \codigo{dp} e a tabela volta para a \codigo{main} para imprimir.
 
-\begin{lstlisting}[caption={Função da Mochila Multidimensional em ponteiro.}, label={lst:mochila}]
-int ***mochila_multidimensional(Objeto itens[], int n, int W, int V) {
-    int ***dp = gera_dp(n, W, V);
-    for (int i = 1; i <= n; i++) {
-        Objeto it = itens[i - 1];
-        for (int w = 0; w <= W; w++)
-            for (int v = 0; v <= V; v++) {
-                if (w - it.peso >= 0 && v - it.volume >= 0)
-                    dp[i][w][v] = max(
-                        dp[i - 1][w][v],
-                        dp[i - 1][w - it.peso][v - it.volume] + it.valor
-                    );
-                else
-                    dp[i][w][v] = dp[i - 1][w][v];
-            }
-    }
-    return dp;
-}
-\end{lstlisting}
+\lstinputlisting[caption={Função da Mochila Multidimensional em ponteiro.}, label={lst:mochila}, linerange={38-54}]{../implementacao/mochila_multidimensional.c}
 
 \subsection{Escolha dos Itens}
 
 Ao final da programação dinâmica, olhando a última célula, escolheu o maior valor $Z = dp[n][W][V]$ e $X_i$ para os itens escolhidos na mochila, na Listagem~\ref{lst:escolha}. O laço vai de $i = n$ até $1$, se o valor for igual ($dp[i][W][V] == dp[i - 1][W][V]$), o item não foi levado ($X_i = 0$). Se mudou, o item foi levado ($X_i = 1$). Se o item foi levado, tira o peso e o volume de $W$ e $V$, e continua olhando o item anterior e os itens levados.
 
-\begin{lstlisting}[caption={Escolha dos itens levados na mochila.}, label={lst:escolha}]
-    for (int i = n; i >= 1; i--) {
-        x[i - 1] = (dp[i][W][V] == dp[i - 1][W][V]) ? 0 : 1;
-        if (x[i - 1] == 1) {
-            W = W - itens[i - 1].peso;
-            V = V - itens[i - 1].volume;
-        }
-    }
-\end{lstlisting}
+\lstinputlisting[caption={Escolha dos itens levados na mochila.}, label={lst:escolha}, linerange={180-186}]{../implementacao/mochila_multidimensional.c}
 
 \subsection{Controle de Memória}
 
 O problema é que a memória pode estourar sem um máximo de capacidades, porque o \codigo{calloc} nunca devolve \codigo{NULL} e o sistema operacional encerra o programa (\codigo{Morto} na terminal). Para resolver isso, o código calcula o tamanho em MB antes de montar os objetos na \codigo{dp} e cancela se passar de $1024.0$ MB, como mostra a Listagem~\ref{lst:memoria}.
 
-\begin{lstlisting}[caption={Verificação de memória antes da alocação.}, label={lst:memoria}]
-    double mb = (double) (n + 1) * (W + 1) * (V + 1) * sizeof(int) / (1024.0 * 1024.0);
-    if (mb > 1024.0) {
-        printf("\n\nMemoria insuficiente: a tabela pediria %.1f MB."
-               "Reduza n, W ou V.\n\n", mb);
-        exit(1);
-    }
-\end{lstlisting}
+\lstinputlisting[caption={Verificação de memória antes da alocação.}, label={lst:memoria}, linerange={149-154}]{../implementacao/mochila_multidimensional.c}
 
 \section{Complexidade do Algoritmo}
 

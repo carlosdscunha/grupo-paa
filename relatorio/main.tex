@@ -17,7 +17,6 @@
 %%   eca:    Engenharia de Controle e Automação
 %% ------------------------------------------------------------------------
 
-
 \documentclass[relatoriodisciplinaPAA/ec]{cls/faeng}
 %% Disciplina:
 %%   relatoriodisciplinaSD:                 Sistemas Digitais
@@ -68,7 +67,7 @@
 
 
 
-
+\renewcommand{\lstlistlistingname}{Lista de Listagens}
 \lstset{
   language=C,
   basicstyle=\ttfamily\footnotesize,
@@ -80,6 +79,8 @@
   breaklines=true,
   tabsize=2,
   showstringspaces=false,
+  columns=fullflexible,
+  keepspaces=true,
   literate={á}{{\'a}}1 {ã}{{\~a}}1 {â}{{\^a}}1 {ç}{{\c c}}1 {é}{{\'e}}1
            {ê}{{\^e}}1 {í}{{\'i}}1 {ó}{{\'o}}1 {õ}{{\~o}}1 {ô}{{\^o}}1 {ú}{{\'u}}1
 }
@@ -87,6 +88,9 @@
 \usepackage{tcolorbox}
 \newtcbox{\codigo}{on line, colback=gray!10, colframe=gray!30, boxrule=0.5pt, arc=2pt, boxsep=0pt, left=2pt, right=2pt, top=1.5pt, bottom=1.5pt, fontupper=\ttfamily\small}
 \renewcommand{\lstlistingname}{Listagem}
+
+\setlength{\beforechapskip}{-5pt}
+\setlength{\afterchapskip}{18pt}
 
 %% ========================================================================
 %% Informações de dados para CAPA e FOLHA DE ROSTO
@@ -279,11 +283,10 @@
 %% ------------------------------------------------------------------------
 %% Inicia os apêndices
 %% ------------------------------------------------------------------------
-% \begin{apendicesenv}
-% \partapendices %% Imprime uma página indicando o início dos apêndices
-% \chapter{Quisque libero justo} %% Divisão em capítulos, como no restante
-% \lipsum[1-5]
-% \end{apendicesenv}
+\begin{apendicesenv}
+  \chapter{Código-fonte completo}
+  \lstinputlisting[caption={mochila\_multidimensional.c}]{../implementacao/mochila_multidimensional.c}
+\end{apendicesenv}
 %% ========================================================================
 
 %% ========================================================================
