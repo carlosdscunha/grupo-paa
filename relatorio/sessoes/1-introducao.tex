@@ -26,21 +26,20 @@ forma, na Tabela~\ref{tab:modelo}:
     \centering
     \caption{Notação Matemática do Modelo.}
     \label{tab:modelo}
-    \renewcommand{\arraystretch}{1.2} % Controla o espaçamento vertical (1.0 é o padrão)
-    \begin{tabular}{l l p{8.2cm}}
+    \renewcommand{\arraystretch}{1.2}
+    \begin{tabular}{l p{9.0cm}}
         \hline
-        \textbf{Equação}                  &                                                       & \textbf{Descrição}                                  \\
+        \textbf{Equação}                          & \textbf{Descrição}                                       \\
         \hline
-        $\displaystyle N \to n$           & (\refstepcounter{equation}\theequation)\label{eq:N}   & Quantidade de objetos                               \\
-        $\displaystyle M \to M$           & (\refstepcounter{equation}\theequation)\label{eq:M}   & Quantidade de restrições                            \\
-        $\displaystyle P_i \to valor$     & (\refstepcounter{equation}\theequation)\label{eq:pi}  & Valor do objeto                                     \\
-        $\displaystyle A_{i1} \to peso$   & (\refstepcounter{equation}\theequation)\label{eq:aij} & Quantidade do recurso $j$ consumida pelo objeto $i$ \\
-        $\displaystyle A_{i2} \to volume$ & (\refstepcounter{equation}\theequation)\label{eq:aij} & Quantidade do recurso $j$ consumida pelo objeto $i$ \\
-        $\displaystyle B_1 \to W$         & (\refstepcounter{equation}\theequation)\label{eq:bj}  & Capacidade máxima do recurso $j$                    \\
-        $\displaystyle B_2 \to V$         & (\refstepcounter{equation}\theequation)\label{eq:bj}  & Capacidade máxima do recurso $j$                    \\
-        $\displaystyle X_i$               & (\refstepcounter{equation}\theequation)\label{eq:xi}  & Indica se o objeto foi escolhido                    \\
+        $N \to n$                                 & Quantidade de objetos                                    \\
+        $M = 2$                                   & Quantidade de restrições                                 \\
+        $P_i \to valor$                           & Valor do objeto                                          \\
+        $A_{i1} \to peso$, $A_{i2} \to volume$    & Quantidade do recurso $j$ consumida pelo objeto $i$      \\
+        $B_1 \to W$, $B_2 \to V$                  & Capacidade máxima do recurso $j$                         \\
+        $X_i \to x$                               & Indica se o objeto foi escolhido                         \\
+        $DP[i][r_1, \cdots, r_m] \to dp[i][w][v]$ & Tabela de programação dinâmica, onde $r_1, r_2 \to w, v$ \\
         \hline
-        \multicolumn{3}{c}{Fonte: \cite{laabadi2018}}                                                                                                   \\
+        \multicolumn{2}{c}{Fonte: \cite{laabadi2018}}                                                        \\
     \end{tabular}
 \end{table}
 
@@ -48,10 +47,10 @@ forma, na Tabela~\ref{tab:modelo}:
 Sendo $X_i = 0$ (objeto não escolhido) e $X_i = 1$ (objeto escolhido).
 
 Fórmula para conseguir o maior valor possível
-$$\displaystyle \text{Maximizar}\,Z = \sum_{i=1}^{n} p_i x_i$$
+$$\displaystyle \text{Maximizar}\,Z = \sum_{i=1}^{N} P_i X_i$$
 
 Expressão que representa as restrições
-$$\displaystyle \sum_{i=1}^{n} a_{ij} x_i \leq b_j$$
+$$\displaystyle \sum_{i=1}^{N} A_{ij} X_i \leq B_j$$
 
 \subsection*{Diferença entre mochila tradicional e multidimensional}
 Portanto, a diferença entre a mochila tradicional e a multidimensional, é que a primeira tem apenas uma restrição (como peso ou espaço) e cada item tem um único peso.
@@ -72,7 +71,7 @@ A Programação Dinâmica resolve problemas grandes dividindo-os em subproblemas
 
 O método funciona porque o problema tem uma boa subestrutura (a melhor escolha geral usa as melhores escolhas menores) e subproblemas sobrepostos (os mesmos estados de capacidade aparecem várias vezes).
 
-Seguindo a notação do modelo, onde i representa o objeto $\left(1  \cdots  N\right)$, $j$ representa o recurso $\left(1  \cdots  M\right)$, $P_i$ é o valor do objeto, $ A_{ij}$ é o consumo do recurso $j$ pelo objeto $i$ e $B_j$ é a capacidade máxima de cada recurso, o estado da tabela acompanha o objeto atual $i$ e as capacidades disponíveis $(r_1\text{, } r_2\text{, } \cdots \text{, } r_m)$ em cada restrição.
+Seguindo a notação da Tabela~\ref{tab:modelo}, o estado da tabela acompanha o objeto atual $i$ e as capacidades disponíveis $(r_1\text{, } r_2\text{, } \cdots \text{, } r_m)$ em cada restrição.
 $$
     \begin{aligned}
         DP[i][r_1\text{, } r_2\text{, } \cdots \text{, } r_m] = \max(\; & DP[i-1][r_1\text{, } r_2\text{, } \cdots \text{, } r_m]\text{, }       \\
@@ -80,4 +79,4 @@ $$
     \end{aligned}
 $$
 
-A cada passo, é decidido entre não levar o objeto $i$ (mantendo o valor anterior) ou levá-lo, caso exista folga em todas as restrições $(R_j \geq  A_{ij} \text{ para todo } j = 1\text{, } \cdots \text{, } M)$. Preenchendo a tabela de forma \textit{bottom-up}, chega-se à solução. O custo de tempo e memória fica em $O(n \cdot b_1 \cdot b_2 \cdots b_m)$, aumentando conforme crescem os objetos e os limites dos recursos.
+A cada passo, é decidido entre não levar o objeto $i$ (mantendo o valor anterior) ou levá-lo, caso exista folga em todas as restrições $(r_j \geq  A_{ij} \text{ para todo } j = 1\text{, } \cdots \text{, } M)$. Preenchendo a tabela de forma \textit{bottom-up}, chega-se à solução.

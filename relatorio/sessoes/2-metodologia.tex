@@ -13,8 +13,7 @@ $$
     \end{aligned}
 $$
 
-Onde $i$ é o item, $w$ é o peso disponível e $v$ é o volume disponível, seguindo a notação do modelo do Capítulo~\ref{chap:introducao} para
-$$M = 2\text{, onde } N \to n\text{, } P_i \to \text{valor, } A_{i1} \to \text{peso, } A_{i2} \to \text{volume, } B_1 \to W \text{ e } B_2 \to V.$$
+Onde $i$ é o item, $w$ é o peso disponível e $v$ é o volume disponível, seguindo a notação da Tabela~\ref{tab:modelo} do Capítulo~\ref{chap:introducao}, com $M = 2$.
 
 \textbf{Obs.:} As duas variáveis têm a mesma letra, mas $(W \neq w)$ e $(V \neq v)$, onde as maiúsculas são as capacidades da mochila e as minúsculas são o peso e o volume disponíveis na célula.
 
@@ -91,8 +90,7 @@ Foram utilizados $3$ itens e o máximo de capacidades com os mesmos valores e pe
 \section{Implementação}
 
 O algoritmo da Mochila Multidimensional foi adaptado da clássica Mochila 0-1.
-A linguagem escolhida é C, utilizando as bibliotecas padrão.
-A clássica controla só uma restrição (o peso), e a multidimensional controla mais de uma (aqui, peso e volume). Seguindo como funciona a implementação:
+A linguagem escolhida é C, utilizando as bibliotecas padrão. Seguindo como funciona a implementação:
 
 \subsection{Programação Dinâmica}
 Foi utilizada a tabela 3D de programação dinâmica com matrizes \codigo{W} por \codigo{V}, na estrutura \codigo{dp[n][W][V]}. Para criar o ponteiro de matriz na função \codigo{gera\_dp()}, foi feita a alocação das matrizes de inteiros por dois laços aninhados e três funções \codigo{calloc}, de \codigo{n+1} até \codigo{V+1}, na Listagem~\ref{lst:dp}.
