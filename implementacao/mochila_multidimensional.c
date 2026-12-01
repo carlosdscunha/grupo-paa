@@ -19,8 +19,7 @@ int ***gera_dp(int n, int W, int V) {
     int ***novo_dp = (int ***) calloc(n + 1, sizeof(int **));
     for (int i = 0; i <= n; i++) {
         novo_dp[i] = (int **) calloc(W + 1, sizeof(int *));
-        for (int j = 0; j <= W; j++)
-            novo_dp[i][j] = (int *) calloc(V + 1, sizeof(int));
+        for (int j = 0; j <= W; j++) novo_dp[i][j] = (int *) calloc(V + 1, sizeof(int));
     }
     return novo_dp;
 }
@@ -42,10 +41,7 @@ int ***mochila_multidimensional(Objeto itens[], int n, int W, int V) {
         for (int w = 0; w <= W; w++)
             for (int v = 0; v <= V; v++) {
                 if (w - it.peso >= 0 && v - it.volume >= 0)
-                    dp[i][w][v] = max(
-                        dp[i - 1][w][v],
-                        dp[i - 1][w - it.peso][v - it.volume] + it.valor
-                    );
+                    dp[i][w][v] = max(dp[i - 1][w][v], dp[i - 1][w - it.peso][v - it.volume] + it.valor);
                 else
                     dp[i][w][v] = dp[i - 1][w][v];
             }
@@ -73,6 +69,7 @@ void lido_texto(const char mens[], char buffer[], size_t tamanho, bool impri) {
         printf("Não digitou, tente novamente\n");
         return lido_texto(mens, buffer, tamanho, impri);
     }
+    if (impri) printf("%s\n", buffer);
 }
 
 void lido_int(const char mens[], int *var, bool impri) {
@@ -81,6 +78,7 @@ void lido_int(const char mens[], int *var, bool impri) {
     if (scanf("%d", var) != 1) *var = 0;
 
     limpriar_buffer(); // Para limpriar sujo
+   if(impri) printf("%d\n", *var);
 }
 
 void imprimir_tabelas(int ***dp, Objeto itens[], int n, int W, int V) {
@@ -146,10 +144,11 @@ int main(void) {
     lido_int("Máximo de peso W = ", &W, 1);
     lido_int("Máximo de volume V = ", &V, 1);
 
-    double mb = (double)(n + 1) * (W + 1) * (V + 1) * sizeof(int) / (1024.0 * 1024.0);
+    double mb = (double) (n + 1) * (W + 1) * (V + 1) * sizeof(int) / (1024.0 * 1024.0);
     if (mb > 1024.0) {
         printf("\n\nMemoria insuficiente: a tabela pediria %.1f MB."
-                "Reduza n, W ou V.\n\n", mb);
+               "Reduza n, W ou V.\n\n",
+        mb);
         exit(1);
     }
 
