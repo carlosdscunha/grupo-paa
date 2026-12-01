@@ -97,6 +97,7 @@ Foi utilizada a tabela 3D de programação dinâmica com matrizes \codigo{W} por
 
 \lstinputlisting[caption={Função da programação dinâmica para alocação das matrizes.}, label={lst:dp}, linerange={18-26}]{../implementacao/mochila_multidimensional.c}
 
+\break
 \subsection{Mochila Multidimensional}
 
 Foi implementada uma função \codigo{mochila\_multidimensional} com retorno em ponteiro para a \codigo{main} e para imprimir as tabelas, na Listagem~\ref{lst:mochila}.
@@ -111,19 +112,19 @@ Foram três laços aninhados para as capacidades disponíveis, e nas matrizes da
 
 Os laços terminam depois de preenchidos, retornam o ponteiro de \codigo{dp} e a tabela volta para a \codigo{main} para imprimir.
 
-\lstinputlisting[caption={Função da Mochila Multidimensional em ponteiro.}, label={lst:mochila}, linerange={38-54}]{../implementacao/mochila_multidimensional.c}
+\lstinputlisting[caption={Função da Mochila Multidimensional em ponteiro.}, label={lst:mochila}, linerange={38-52}]{../implementacao/mochila_multidimensional.c}
 
 \subsection{Escolha dos Itens}
 
 Ao final da programação dinâmica, olhando a última célula, escolheu o maior valor $Z = dp[n][W][V]$ e $X_i$ para os itens escolhidos na mochila, na Listagem~\ref{lst:escolha}. O laço vai de $i = n$ até $1$, se o valor for igual ($dp[i][W][V] == dp[i - 1][W][V]$), o item não foi levado ($X_i = 0$). Se mudou, o item foi levado ($X_i = 1$). Se o item foi levado, tira o peso e o volume de $W$ e $V$, e continua olhando o item anterior e os itens levados.
 
-\lstinputlisting[caption={Escolha dos itens levados na mochila.}, label={lst:escolha}, linerange={180-186}]{../implementacao/mochila_multidimensional.c}
+\lstinputlisting[caption={Escolha dos itens levados na mochila.}, label={lst:escolha}, linerange={182-188}]{../implementacao/mochila_multidimensional.c}
 
 \subsection{Controle de Memória}
 
 O problema é que a memória pode estourar sem um máximo de capacidades, porque o \codigo{calloc} nunca devolve \codigo{NULL} e o sistema operacional encerra o programa (\codigo{Morto} na terminal). Para resolver isso, o código calcula o tamanho em MB antes de montar os objetos na \codigo{dp} e cancela se passar de $1024.0$ MB, como mostra a Listagem~\ref{lst:memoria}.
 
-\lstinputlisting[caption={Verificação de memória antes da alocação.}, label={lst:memoria}, linerange={149-154}]{../implementacao/mochila_multidimensional.c}
+\lstinputlisting[caption={Verificação de memória antes da alocação.}, label={lst:memoria}, linerange={151-156}]{../implementacao/mochila_multidimensional.c}
 
 \section{Complexidade do Algoritmo}
 

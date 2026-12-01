@@ -1,19 +1,126 @@
 \chapter{Resultados}
 \label{chap:resultados}
 
-Mostrar os resultados alcançados para pelo menos 2 instâncias do problema
+Nesta seção são apresentados os resultados obtidos durante a execução do algoritmo para o Problema da Mochila Multidimensional. Foram utilizadas três instâncias com diferentes quantidades de objetos e capacidades máximas de peso e volume, com o objetivo de verificar o funcionamento da implementação em diferentes tamanhos de entrada.
+
+A primeira instância foi utilizada como teste pequeno, a segunda como teste intermediário, com dados definidos manualmente, e a terceira como teste maior, utilizando $30$ objetos provenientes do arquivo original de maior dimensão.
+
+\subsection{Comparação das Instâncias}
 
 \begin{table}[H]
     \centering
-    \caption{Título da tabela}
-    \label{tab:exemplo}
-    \begin{tabular}{lcc}
+    \caption{Comparação dos resultados obtidos nas instâncias avaliadas}
+    \label{tab:comparacao}
+    \begin{tabularx}{\textwidth}{
+            l
+            >{\hsize=0.6\hsize\raggedright\arraybackslash}X
+            >{\hsize=0.8\hsize\raggedright\arraybackslash}X
+            >{\hsize=1.6\hsize\raggedright\arraybackslash}X
+        }
         \toprule
-        Coluna 1 & Coluna 2 & Coluna 3 \\
+        Característica     & Instância 1                       & Instância 2                                               & Instância 3                                                                                                                                              \\
         \midrule
-        Linha 1  & 0        & 0        \\
-        Linha 2  & 0        & 0        \\
+        Quant. de itens    & 3                                 & 5                                                         & 30                                                                                                                                                       \\
+        Peso máximo        & 4                                 & 10                                                        & 1000                                                                                                                                                     \\
+        Volume máximo      & 3                                 & 12                                                        & 1000                                                                                                                                                     \\
+        Quant. selecionada & 2                                 & 4                                                         & 6                                                                                                                                                        \\
+        \addlinespace
+        Itens selecionados & Notebook e Violão                 & Notebook, Câmera, Livro e Tablet                          & Smartphone Padrão, Fone Bluetooth Padrão, HD Externo 1TB Padrão, Câmera Compacta Padrão, Smartphone Compacto, Fone Bluetooth Compacto                    \\
+        \addlinespace
+        Valor total        & \textbf{R\$ 3.500}                & \textbf{R\$ 7.500}                                        & \textbf{R\$ 9.434}                                                                                                                                       \\
+        Peso utilizado     & $3+1=\mathbf{4}$                  & $3+2+1+2=\mathbf{8}$                                      & $169 + 52 + 168 + 354 + 200 + 56 = \mathbf{999}$                                                                                                         \\
+        Volume utilizado   & $1+1=\mathbf{2}$                  & $2+4+2+3=\mathbf{11}$                                     & $116 + 85 + 127 + 403 + 138 + 86 = \mathbf{955}$                                                                                                         \\
+        \addlinespace
+        Vetor              & $X = (0, \textbf{1}, \textbf{1})$ & $X = (\textbf{1}, 0, \textbf{1}, \textbf{1}, \textbf{1})$ & $X = ($\textbf{1}, 0, 0, 0, 0, \textbf{1}, 0, 0, \textbf{1}, 0, 0, 0, 0, \textbf{1}, 0, 0, 0, 0, 0, 0, 0, 0, 0, \textbf{1}, 0, 0, 0, 0, \textbf{1}, 0$)$ \\
         \bottomrule
-    \end{tabular}
+    \end{tabularx}
     \fonte{Elaborado pelos autores (2026).}
 \end{table}
+
+
+
+\section{Resultados por Instância}
+\subsection*{Instância 1 – Teste pequeno }
+
+A primeira instância foi composta por três objetos, com capacidade máxima de peso igual a $4$ e volume máximo igual a $3$.
+
+Após a execução do algoritmo, foram selecionados os objetos Notebook e Violão, resultando em um valor total de \textbf{R\$ 3.500}. O peso utilizado foi \textbf{4}, enquanto o volume utilizado foi \textbf{2}.
+
+O vetor de seleção obtido foi $X = (0, \textbf{1}, \textbf{1})$, indicando que o primeiro objeto não foi selecionado, enquanto o segundo e o terceiro foram incluídos na solução.
+
+O resultado demonstra que o algoritmo conseguiu selecionar uma combinação de objetos que respeita simultaneamente as restrições de peso e volume, utilizando toda a capacidade de peso disponível.
+
+
+\begin{figure}[H]
+    \centering
+    \caption{Saída do programa – Teste pequeno}
+    \includegraphics[height=0.83\textwidth]{figuras/inst1-1.png}\hfill
+    \includegraphics[height=0.83\textwidth]{figuras/inst1-2.png}
+    \label{fig:inst1}
+    \fonte{Elaborado pelos autores (2026).}
+\end{figure}
+
+
+\subsection*{Instância 2 – Teste intermediário}
+
+A segunda instância foi construída manualmente, sendo composta por cinco objetos, com capacidade máxima de peso igual a $10$ e volume máximo igual a $12$.
+
+O algoritmo selecionou os objetos Notebook, Câmera, Livro e Tablet, alcançando um valor total de \textbf{R\$ 7.500}. O peso utilizado foi \textbf{8} e o volume utilizado foi \textbf{11}.
+
+O vetor de seleção obtido foi $X = (\textbf{1}, 0, \textbf{1}, \textbf{1}, \textbf{1})$, indicando que o segundo objeto não foi selecionado, enquanto os demais foram incluídos na solução.
+
+Nesse teste, foi possível observar uma combinação com maior quantidade de objetos selecionados em comparação à primeira instância, respeitando os limites estabelecidos. Ao final, permaneceram disponíveis $2$ unidades de peso e $1$ unidade de volume.
+
+
+\begin{figure}[H]
+    \centering
+    \caption{Saída do programa – Teste intermediário}
+    \includegraphics[height=1\textwidth]{figuras/inst2-1.png}\hfill
+    \includegraphics[height=1\textwidth]{figuras/inst2-2.png}
+    \label{fig:inst2}
+    \fonte{Elaborado pelos autores (2026).}
+\end{figure}
+
+
+
+
+\subsection*{Instância 3 – Teste maior}
+
+A terceira instância foi composta por 30 objetos, com capacidade máxima de peso igual a 1000 e volume máximo igual a 1000. Para esse teste, foram utilizados os 30 primeiros objetos do arquivo original de maior dimensão.
+
+Após a execução, o algoritmo obteve um valor total de \textbf{R\$ 9.434}, selecionando seis objetos: Smartphone Padrão, Fone Bluetooth Padrão, HD Externo 1TB Padrão, Câmera Compacta Padrão, Smartphone Compacto e Fone Bluetooth Compacto.
+
+O peso total utilizado foi \textbf{999}, enquanto o volume utilizado foi \textbf{955}. Dessa forma, a solução respeitou as capacidades máximas estabelecidas, utilizando 99,9\% do peso disponível e 95,5\% do volume disponível.
+
+O vetor de seleção indica quais dos 30 objetos foram incluídos na solução. Os objetos selecionados correspondem às posições 1, 6, 9, 14, 24 e 29 do conjunto de entrada.
+
+O resultado demonstra que, mesmo com 30 objetos disponíveis, não é necessário selecionar todos eles para obter uma solução de maior valor. O algoritmo busca uma combinação que maximize o valor total, considerando simultaneamente as restrições de peso e volume.
+
+Além disso, a solução apresentou uma utilização próxima ao limite máximo de peso, enquanto ainda permaneceu uma pequena quantidade de volume disponível. Isso evidencia que as duas restrições influenciam a escolha dos objetos e precisam ser consideradas durante a resolução do problema.
+
+\begin{figure}[H]
+    \centering
+    \caption{Saída do programa – Teste maior}
+    \includegraphics[height=0.56\textwidth]{figuras/inst3-1.png}\hfill
+    \includegraphics[height=0.56\textwidth]{figuras/inst3-2.png}\hfill
+    \includegraphics[height=0.56\textwidth]{figuras/inst3-3.png}
+    \label{fig:inst3}
+    \fonte{Elaborado pelos autores (2026).}
+\end{figure}
+
+
+\section{Análise dos Resultados}
+
+A partir dos resultados obtidos, observa-se que o algoritmo conseguiu gerar soluções que respeitam as restrições de peso e volume nas três instâncias avaliadas.
+
+Na primeira instância, composta por três objetos, foi possível verificar o funcionamento da implementação em um cenário simples. A solução selecionada atingiu o limite máximo de peso, sem ultrapassar o volume permitido.
+
+Na segunda instância, com cinco objetos definidos manualmente, o algoritmo encontrou uma combinação de quatro objetos, respeitando as capacidades da mochila. Esse teste permitiu observar o funcionamento da implementação em uma entrada intermediária.
+
+Já na terceira instância, composta por 30 objetos, o algoritmo selecionou seis itens, alcançando o valor total de R\$ 9.434. A solução utilizou 999 unidades de peso e 955 unidades de volume, permanecendo dentro dos limites estabelecidos.
+
+Os resultados mostram que a quantidade de objetos disponíveis não determina diretamente a quantidade de objetos selecionados. A escolha depende dos valores, pesos e volumes de cada item, bem como das capacidades máximas da mochila.
+
+Também é importante destacar que os valores totais das três instâncias não devem ser comparados isoladamente como medida de desempenho, pois cada teste possui objetos e capacidades diferentes. A comparação permite verificar o comportamento da implementação em diferentes tamanhos de entrada, mas não representa, por si só, uma avaliação do tempo de execução ou da eficiência computacional.
+
+Dessa forma, os testes realizados permitiram verificar a aplicação do algoritmo em instâncias pequenas, intermediárias e maiores, além de confirmar que as soluções obtidas respeitam as restrições estabelecidas para o problema.

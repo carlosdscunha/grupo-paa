@@ -19,7 +19,8 @@ int ***gera_dp(int n, int W, int V) {
     int ***novo_dp = (int ***) calloc(n + 1, sizeof(int **));
     for (int i = 0; i <= n; i++) {
         novo_dp[i] = (int **) calloc(W + 1, sizeof(int *));
-        for (int j = 0; j <= W; j++) novo_dp[i][j] = (int *) calloc(V + 1, sizeof(int));
+        for (int j = 0; j <= W; j++)
+            novo_dp[i][j] = (int *) calloc(V + 1, sizeof(int));
     }
     return novo_dp;
 }
@@ -41,7 +42,10 @@ int ***mochila_multidimensional(Objeto itens[], int n, int W, int V) {
         for (int w = 0; w <= W; w++)
             for (int v = 0; v <= V; v++) {
                 if (w - it.peso >= 0 && v - it.volume >= 0)
-                    dp[i][w][v] = max(dp[i - 1][w][v], dp[i - 1][w - it.peso][v - it.volume] + it.valor);
+                    dp[i][w][v] = max(
+                                dp[i - 1][w][v],
+                                dp[i - 1][w - it.peso][v - it.volume] + it.valor
+                            );
                 else
                     dp[i][w][v] = dp[i - 1][w][v];
             }
@@ -78,7 +82,7 @@ void lido_int(const char mens[], int *var, bool impri) {
     if (scanf("%d", var) != 1) *var = 0;
 
     limpriar_buffer(); // Para limpriar sujo
-   if(impri) printf("%d\n", *var);
+    if (impri) printf("%d\n", *var);
 }
 
 void imprimir_tabelas(int ***dp, Objeto itens[], int n, int W, int V) {
@@ -144,11 +148,10 @@ int main(void) {
     lido_int("Máximo de peso W = ", &W, 1);
     lido_int("Máximo de volume V = ", &V, 1);
 
-    double mb = (double) (n + 1) * (W + 1) * (V + 1) * sizeof(int) / (1024.0 * 1024.0);
+    double mb = (double)(n + 1) * (W + 1) * (V + 1) * sizeof(int) / (1024.0 * 1024.0);
     if (mb > 1024.0) {
         printf("\n\nMemoria insuficiente: a tabela pediria %.1f MB."
-               "Reduza n, W ou V.\n\n",
-        mb);
+               "Reduza n, W ou V.\n\n", mb);
         exit(1);
     }
 
@@ -186,19 +189,24 @@ int main(void) {
 
     printf("Xi = (");
     for (int i = 0; i < n; i++) {
-        if (n > 10 && i == 5) {
-            printf("..., ");
-            i = n - 5;
-        } else {
-            printf("%d%s", x[i], (i < n - 1) ? ", " : "");
-        }
+        // if (n > 10 && i == 5) {
+        //     printf("..., ");
+        //     i = n - 5;
+        // } else {
+        printf("%d%s", x[i], (i < n - 1) ? ", " : "");
+        // }
     }
     printf(")\n");
 
     printf("Levou: ");
+    int num = 0;
     for (int i = 0; i < n; i++)
-        if (x[i] == 1) printf("%s,", itens[i].nome);
+        if (x[i] == 1) {
+            printf("%s,", itens[i].nome);
+            num++;
+        }
     printf("\n");
+    printf("Itens selecionados: %d de %d\n", num, n);
 
     liberar_dp(dp, n, w_aux);
     free(itens);

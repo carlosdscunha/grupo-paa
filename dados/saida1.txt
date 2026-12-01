@@ -1,9 +1,24 @@
 Informe números inteiros:
-    Quantidade de itens n:     Máximo de peso W =      Máximo de volume V =  
+    Quantidade de itens n: 3
+    Máximo de peso W =  4
+    Máximo de volume V =  3
+
 Informe os dados dos itens:
-1  Nome do item:     Valor: R$      Peso:      Volume:  
-2  Nome do item:     Valor: R$      Peso:      Volume:  
-3  Nome do item:     Valor: R$      Peso:      Volume:  
+1  Nome do item: RÁDIO
+    Valor: R$  3000
+    Peso:  4
+    Volume:  1
+
+2  Nome do item: NOTEBOOK
+    Valor: R$  2000
+    Peso:  3
+    Volume:  1
+
+3  Nome do item: VIOLÃO
+    Valor: R$  1500
+    Peso:  1
+    Volume:  1
+
 
 1 RÁDIO   (valores em R$)
            v=0     v=1     v=2     v=3
@@ -32,3 +47,4 @@ w=4          0    3000    3500    3500
 Z = 3500
 Xi = (0, 1, 1)
 Levou: NOTEBOOK,VIOLÃO,
+Itens selecionados: 2 de 3
